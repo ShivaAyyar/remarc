@@ -1,0 +1,2 @@
+dataset,N,Ns,sigma,seed,genotypes,drugs,L,epochs,mdp_s,rl_s,fit_mdp,fit_rl,fit_best_single,fit_random
+rmf,2,1.0,1.0,2,4,4,20,300,74317.02659613639,,0.22098776317069674,,0.4432698954299378,0.4740254907229762
