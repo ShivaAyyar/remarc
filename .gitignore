@@ -142,15 +142,15 @@ cython_debug/
 .DS_Store
 
 # Project specific
+*.png
 prof_practice.stats
 *.pdf
-log/
+log/*
 !log/runtime/
 !log/runtime/**
 dontsetup.txt
 model_info*.json
 pareto_frontier_results.csv
 notes.txt
-*.png
 *.onnx
 .gemini/

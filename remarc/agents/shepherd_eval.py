@@ -372,7 +372,7 @@ class ShepherdMDP:
 
         with warnings.catch_warnings():
             warnings.simplefilter("ignore", SparseEfficiencyWarning)
-            vi = mdp.ValueIteration(P, R, discount=self.discount, max_iter=max_iter)
+            vi = mdp.ValueIteration(P, R, discount=self.discount, epsilon=1e-4, max_iter=max_iter)
             vi.run()
 
         self.policy = np.array(vi.policy)

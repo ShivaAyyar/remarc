@@ -28,7 +28,7 @@ from remarc.envs.wright_fisher_env import ThreeGenotypeEnv, WrightFisherEnv
 
 # Direclty copied these from run plots py
 LR = 1e-4
-MR = 1e-5
+MR = 1e-3
 EPISODE_STEPS = 500
 REWARD_SCALE = 100.0
 AMP = 1.0
