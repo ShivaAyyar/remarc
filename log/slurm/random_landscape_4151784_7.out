@@ -1,0 +1,345 @@
+
+=== rmf N=2 Ns=1.0 seed=1: 4 genotypes, 4 drugs ===
+Solving MDP (L=3)...
+Computing transition matrix for action 1 of 4...
+Computing dense expm for 27x27 matrix...
+Computing transition matrix for action 2 of 4...
+Computing dense expm for 27x27 matrix...
+Computing transition matrix for action 3 of 4...
+Computing dense expm for 27x27 matrix...
+Computing transition matrix for action 4 of 4...
+Computing dense expm for 27x27 matrix...
+MDP done in 0.1s
+Training PPO (300 epochs)...
+Run parameters saved to: /mnt/vstor/SOM_CCCC_JGS25/sayyar/remarc/log/params/timing_rmf_N2_sig1.0_Ns1.0_seed1_e300_params.json
+Saving landscapes to active_landscapes_timing_rmf_N2_sig1.0_Ns1.0_seed1_e300.pkl
+Number of drugs: 4
+Saving testing environments to testing_envs.pkl
+Policy Action Space: Discrete(4)
+Max epochs set to: 300
+Best policy saved to: /mnt/vstor/SOM_CCCC_JGS25/sayyar/remarc/log/RL/best_policy_timing_rmf_N2_sig1.0_Ns1.0_seed1_e300.pth
+Epoch #1: test_reward: 72.049765 ± 8.382504, best_reward: 82.592714 ± 22.114285 in #0
+Epoch #2: test_reward: 59.940837 ± 32.513199, best_reward: 82.592714 ± 22.114285 in #0
+Best policy saved to: /mnt/vstor/SOM_CCCC_JGS25/sayyar/remarc/log/RL/best_policy_timing_rmf_N2_sig1.0_Ns1.0_seed1_e300.pth
+Epoch #3: test_reward: 194.078749 ± 25.608090, best_reward: 194.078749 ± 25.608090 in #3
+Epoch #4: test_reward: 62.631333 ± 22.662567, best_reward: 194.078749 ± 25.608090 in #3
+Best policy saved to: /mnt/vstor/SOM_CCCC_JGS25/sayyar/remarc/log/RL/best_policy_timing_rmf_N2_sig1.0_Ns1.0_seed1_e300.pth
+Epoch #5: test_reward: 196.716967 ± 31.635094, best_reward: 196.716967 ± 31.635094 in #5
+Epoch #6: test_reward: 188.241688 ± 30.267219, best_reward: 196.716967 ± 31.635094 in #5
+Epoch #7: test_reward: 167.493235 ± 95.270601, best_reward: 196.716967 ± 31.635094 in #5
+Epoch #8: test_reward: 175.175613 ± 48.114029, best_reward: 196.716967 ± 31.635094 in #5
+Epoch #9: test_reward: -120.144169 ± 8.169155, best_reward: 196.716967 ± 31.635094 in #5
+Epoch #10: test_reward: -147.215570 ± 48.962900, best_reward: 196.716967 ± 31.635094 in #5
+Epoch #11: test_reward: -123.237316 ± 4.295155, best_reward: 196.716967 ± 31.635094 in #5
+Epoch #12: test_reward: 195.441697 ± 25.297324, best_reward: 196.716967 ± 31.635094 in #5
+Epoch #13: test_reward: 167.811207 ± 41.574711, best_reward: 196.716967 ± 31.635094 in #5
+Epoch #14: test_reward: 150.741633 ± 80.778238, best_reward: 196.716967 ± 31.635094 in #5
+Best policy saved to: /mnt/vstor/SOM_CCCC_JGS25/sayyar/remarc/log/RL/best_policy_timing_rmf_N2_sig1.0_Ns1.0_seed1_e300.pth
+Epoch #15: test_reward: 202.550519 ± 9.168239, best_reward: 202.550519 ± 9.168239 in #15
+Best policy saved to: /mnt/vstor/SOM_CCCC_JGS25/sayyar/remarc/log/RL/best_policy_timing_rmf_N2_sig1.0_Ns1.0_seed1_e300.pth
+Epoch #16: test_reward: 203.932686 ± 4.675037, best_reward: 203.932686 ± 4.675037 in #16
+Epoch #17: test_reward: 190.421319 ± 41.891036, best_reward: 203.932686 ± 4.675037 in #16
+Best policy saved to: /mnt/vstor/SOM_CCCC_JGS25/sayyar/remarc/log/RL/best_policy_timing_rmf_N2_sig1.0_Ns1.0_seed1_e300.pth
+Epoch #18: test_reward: 206.031710 ± 14.710001, best_reward: 206.031710 ± 14.710001 in #18
+Epoch #19: test_reward: 197.578627 ± 23.869889, best_reward: 206.031710 ± 14.710001 in #18
+Epoch #20: test_reward: 184.381662 ± 31.767717, best_reward: 206.031710 ± 14.710001 in #18
+Epoch #21: test_reward: 198.601836 ± 19.150494, best_reward: 206.031710 ± 14.710001 in #18
+Best policy saved to: /mnt/vstor/SOM_CCCC_JGS25/sayyar/remarc/log/RL/best_policy_timing_rmf_N2_sig1.0_Ns1.0_seed1_e300.pth
+Epoch #22: test_reward: 211.861514 ± 8.115919, best_reward: 211.861514 ± 8.115919 in #22
+Epoch #23: test_reward: 184.685003 ± 23.308698, best_reward: 211.861514 ± 8.115919 in #22
+Best policy saved to: /mnt/vstor/SOM_CCCC_JGS25/sayyar/remarc/log/RL/best_policy_timing_rmf_N2_sig1.0_Ns1.0_seed1_e300.pth
+Epoch #24: test_reward: 213.462685 ± 3.755477, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #25: test_reward: 201.055337 ± 16.080557, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #26: test_reward: 211.633578 ± 2.916650, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #27: test_reward: 198.084675 ± 16.520189, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #28: test_reward: 202.451297 ± 11.314663, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #29: test_reward: 173.483228 ± 28.548465, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #30: test_reward: 195.413748 ± 14.956257, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #31: test_reward: 190.065347 ± 27.108637, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #32: test_reward: 170.644707 ± 49.372706, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #33: test_reward: 203.663769 ± 11.921711, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #34: test_reward: 202.225601 ± 11.210034, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #35: test_reward: 174.752787 ± 38.365439, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #36: test_reward: 187.407240 ± 10.893628, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #37: test_reward: 193.769159 ± 22.895311, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #38: test_reward: 176.766865 ± 42.680999, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #39: test_reward: 178.850579 ± 26.493276, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #40: test_reward: 179.357551 ± 34.888944, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #41: test_reward: 143.575618 ± 34.281125, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #42: test_reward: 204.879897 ± 10.695009, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #43: test_reward: 194.543361 ± 27.360671, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #44: test_reward: 192.797586 ± 36.504331, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #45: test_reward: 205.199489 ± 12.019142, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #46: test_reward: 174.809062 ± 32.395697, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #47: test_reward: 196.798507 ± 10.178674, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #48: test_reward: 181.414024 ± 17.585822, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #49: test_reward: 184.839600 ± 29.124603, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #50: test_reward: 204.269032 ± 19.429640, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #51: test_reward: 213.087385 ± 5.502971, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #52: test_reward: 204.239907 ± 8.128824, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #53: test_reward: 196.963023 ± 11.063460, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #54: test_reward: 194.455227 ± 23.623562, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #55: test_reward: 195.070243 ± 18.196881, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #56: test_reward: 197.135306 ± 20.382645, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #57: test_reward: 176.450460 ± 39.363551, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #58: test_reward: 182.149300 ± 50.560084, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #59: test_reward: 181.249229 ± 58.528082, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #60: test_reward: 196.505973 ± 19.984473, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #61: test_reward: 192.694435 ± 30.389080, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #62: test_reward: 195.084827 ± 20.344023, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #63: test_reward: 197.219704 ± 10.066073, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #64: test_reward: 188.699132 ± 23.130838, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #65: test_reward: 202.051096 ± 14.508471, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #66: test_reward: 203.735178 ± 5.221271, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #67: test_reward: 198.693627 ± 15.345989, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #68: test_reward: 195.334928 ± 14.696878, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #69: test_reward: 192.994008 ± 24.011260, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #70: test_reward: 201.283500 ± 8.289515, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #71: test_reward: 145.872929 ± 57.304436, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #72: test_reward: 196.739615 ± 34.874072, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #73: test_reward: 199.281254 ± 9.330957, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #74: test_reward: 203.424029 ± 24.801266, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #75: test_reward: 203.105251 ± 24.024533, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #76: test_reward: 190.231454 ± 25.787597, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #77: test_reward: 186.847704 ± 44.851013, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #78: test_reward: 187.298357 ± 28.859673, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #79: test_reward: 207.994893 ± 15.437107, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #80: test_reward: 197.008993 ± 20.632121, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #81: test_reward: 171.481923 ± 40.056793, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #82: test_reward: 184.023765 ± 43.345560, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #83: test_reward: 165.893857 ± 18.617126, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #84: test_reward: 204.458318 ± 9.929205, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #85: test_reward: 194.896936 ± 19.522178, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #86: test_reward: 187.934764 ± 20.586431, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #87: test_reward: 190.189350 ± 21.104126, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #88: test_reward: 177.074170 ± 27.439075, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #89: test_reward: 187.816527 ± 16.844795, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #90: test_reward: 200.238912 ± 20.835596, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #91: test_reward: 173.594208 ± 23.230160, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #92: test_reward: 150.604096 ± 72.599094, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #93: test_reward: 186.655813 ± 26.572042, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #94: test_reward: 185.510420 ± 22.835095, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #95: test_reward: 186.166339 ± 27.878882, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #96: test_reward: 189.235472 ± 46.354328, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #97: test_reward: 167.467459 ± 21.472554, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #98: test_reward: 179.377126 ± 48.998865, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #99: test_reward: 188.169324 ± 34.129438, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #100: test_reward: 197.318626 ± 12.089821, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #101: test_reward: 209.638081 ± 10.557087, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #102: test_reward: 200.248976 ± 17.751998, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #103: test_reward: 173.673414 ± 33.290578, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #104: test_reward: 167.874691 ± 57.651997, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #105: test_reward: 179.457228 ± 24.307008, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #106: test_reward: 202.579539 ± 21.208229, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #107: test_reward: 208.495772 ± 12.053336, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #108: test_reward: 166.162846 ± 19.605619, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #109: test_reward: 204.553918 ± 11.559391, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #110: test_reward: 210.389841 ± 6.092636, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #111: test_reward: 205.167374 ± 11.454721, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #112: test_reward: 174.323322 ± 35.280725, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #113: test_reward: 197.839872 ± 22.718556, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #114: test_reward: 173.968056 ± 56.847447, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #115: test_reward: 183.987294 ± 29.741913, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #116: test_reward: 177.428768 ± 9.836564, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #117: test_reward: 197.019074 ± 30.152587, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #118: test_reward: 191.487854 ± 14.625367, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #119: test_reward: 189.853444 ± 16.067442, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #120: test_reward: 178.456613 ± 26.505192, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #121: test_reward: 191.183658 ± 28.268115, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #122: test_reward: 192.085571 ± 23.092594, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #123: test_reward: 190.008066 ± 17.164299, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #124: test_reward: 204.063961 ± 15.679613, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #125: test_reward: 207.350221 ± 16.039918, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #126: test_reward: 194.836583 ± 20.931688, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #127: test_reward: 201.879471 ± 12.374980, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #128: test_reward: 192.461732 ± 31.072466, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #129: test_reward: 176.666322 ± 27.873163, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #130: test_reward: 201.807222 ± 17.758934, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #131: test_reward: 211.737126 ± 6.649890, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #132: test_reward: 196.345106 ± 33.000823, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #133: test_reward: 184.124146 ± 58.600248, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #134: test_reward: 176.589413 ± 37.028943, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #135: test_reward: 191.502362 ± 24.742226, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #136: test_reward: 205.497729 ± 10.381252, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #137: test_reward: 188.403872 ± 14.426251, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #138: test_reward: 191.919290 ± 32.035444, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #139: test_reward: 195.178066 ± 14.202498, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #140: test_reward: 194.722492 ± 23.234477, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #141: test_reward: 194.331439 ± 33.055440, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #142: test_reward: 203.989708 ± 8.727946, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #143: test_reward: 184.063845 ± 31.996843, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #144: test_reward: 204.529806 ± 5.304384, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #145: test_reward: 194.223199 ± 22.053646, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #146: test_reward: 207.140396 ± 10.978804, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #147: test_reward: 196.718711 ± 9.667691, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #148: test_reward: 125.254596 ± 56.819619, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #149: test_reward: 200.697051 ± 17.733304, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #150: test_reward: 188.485745 ± 22.640634, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #151: test_reward: 207.695294 ± 8.741193, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #152: test_reward: 209.956337 ± 7.716800, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #153: test_reward: 192.401914 ± 24.547826, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #154: test_reward: 192.446730 ± 38.069415, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #155: test_reward: 193.652374 ± 25.653123, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #156: test_reward: 188.758572 ± 28.228519, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #157: test_reward: 210.952163 ± 3.546220, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #158: test_reward: 155.947757 ± 40.704698, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #159: test_reward: 205.436508 ± 15.599813, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #160: test_reward: 200.265163 ± 25.844077, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #161: test_reward: 196.628354 ± 24.573033, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #162: test_reward: 178.599297 ± 29.576827, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #163: test_reward: 199.553145 ± 14.709028, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #164: test_reward: 198.726091 ± 20.777719, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #165: test_reward: 197.409437 ± 27.706504, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #166: test_reward: 190.276923 ± 24.967151, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #167: test_reward: 191.214460 ± 48.034102, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #168: test_reward: 199.415974 ± 7.393182, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #169: test_reward: 176.334520 ± 30.797003, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #170: test_reward: 193.173826 ± 20.042048, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #171: test_reward: 202.275647 ± 12.352652, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #172: test_reward: 186.843506 ± 16.431793, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #173: test_reward: 210.213639 ± 5.777923, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #174: test_reward: 178.061463 ± 44.723100, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #175: test_reward: 198.201638 ± 22.941829, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #176: test_reward: 184.746946 ± 44.387136, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #177: test_reward: 185.151433 ± 31.948587, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #178: test_reward: 181.204111 ± 29.709249, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #179: test_reward: 185.077440 ± 32.666568, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #180: test_reward: 201.539115 ± 18.750370, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #181: test_reward: 206.858363 ± 9.775069, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #182: test_reward: 208.996758 ± 7.137421, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #183: test_reward: 186.565907 ± 31.933800, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #184: test_reward: 202.551845 ± 16.533900, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #185: test_reward: 185.980462 ± 24.744442, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #186: test_reward: 200.112502 ± 11.857576, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #187: test_reward: 201.141360 ± 15.350099, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #188: test_reward: 183.522639 ± 26.805672, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #189: test_reward: 169.531346 ± 41.525806, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #190: test_reward: 200.662264 ± 15.481752, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #191: test_reward: 183.495587 ± 25.048100, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #192: test_reward: 200.363892 ± 12.023655, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #193: test_reward: 186.823633 ± 29.802754, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #194: test_reward: 203.700080 ± 18.687053, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #195: test_reward: 196.955823 ± 17.071741, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #196: test_reward: 208.603505 ± 9.291551, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #197: test_reward: 184.713338 ± 22.529167, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #198: test_reward: 205.627968 ± 14.790478, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #199: test_reward: 197.329908 ± 12.997004, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #200: test_reward: 207.347712 ± 5.496857, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #201: test_reward: 167.939657 ± 39.963212, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #202: test_reward: 206.135445 ± 18.616153, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #203: test_reward: 189.396786 ± 30.367588, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #204: test_reward: 184.318914 ± 23.973358, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #205: test_reward: 206.882879 ± 8.782251, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #206: test_reward: 187.171829 ± 20.583074, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #207: test_reward: 186.662475 ± 27.635667, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #208: test_reward: 198.324052 ± 21.234107, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #209: test_reward: 193.970777 ± 9.493973, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #210: test_reward: 184.756140 ± 19.998655, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #211: test_reward: 203.393049 ± 16.303677, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #212: test_reward: 201.431274 ± 24.772855, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #213: test_reward: 196.593676 ± 20.816477, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #214: test_reward: 194.822820 ± 20.425768, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #215: test_reward: 179.459645 ± 57.442940, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #216: test_reward: 192.237836 ± 28.419017, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #217: test_reward: 195.861608 ± 22.197737, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #218: test_reward: 207.234850 ± 3.372219, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #219: test_reward: 188.373504 ± 30.702781, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #220: test_reward: 185.000859 ± 21.117731, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #221: test_reward: 204.590237 ± 18.382329, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #222: test_reward: 197.821950 ± 15.757422, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #223: test_reward: 193.108127 ± 27.946759, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #224: test_reward: 191.758810 ± 23.237760, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #225: test_reward: 204.941725 ± 8.369290, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #226: test_reward: 203.612042 ± 15.330925, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #227: test_reward: 194.359301 ± 21.673841, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #228: test_reward: 199.637532 ± 23.576660, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #229: test_reward: 186.878502 ± 13.419846, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #230: test_reward: 180.220802 ± 44.104976, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #231: test_reward: 168.168986 ± 58.683780, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #232: test_reward: 195.444474 ± 23.597921, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #233: test_reward: 198.539034 ± 18.443754, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #234: test_reward: 170.116513 ± 32.540390, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #235: test_reward: 199.577220 ± 24.724973, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #236: test_reward: 191.600452 ± 17.008652, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #237: test_reward: 193.412378 ± 27.166992, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #238: test_reward: 183.785340 ± 39.613178, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #239: test_reward: 189.683590 ± 25.960092, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #240: test_reward: 161.875573 ± 63.626706, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #241: test_reward: 191.067924 ± 21.870819, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #242: test_reward: 182.663970 ± 39.336037, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #243: test_reward: 195.254431 ± 26.054190, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #244: test_reward: 193.376121 ± 20.188744, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #245: test_reward: 185.157423 ± 29.041015, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #246: test_reward: 182.581799 ± 27.644883, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #247: test_reward: 167.723057 ± 48.257995, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #248: test_reward: 191.422249 ± 37.676075, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #249: test_reward: 204.310537 ± 11.515869, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #250: test_reward: 212.829190 ± 7.083339, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #251: test_reward: 201.394285 ± 16.938462, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #252: test_reward: 199.869851 ± 18.626103, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #253: test_reward: 192.788887 ± 18.431187, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #254: test_reward: 174.637953 ± 34.679822, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #255: test_reward: 209.796185 ± 8.053154, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #256: test_reward: 184.032313 ± 18.262095, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #257: test_reward: 169.930863 ± 34.921280, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #258: test_reward: 199.781536 ± 15.278176, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #259: test_reward: 179.287555 ± 31.070393, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #260: test_reward: 190.694202 ± 20.976487, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #261: test_reward: 204.484091 ± 6.369380, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #262: test_reward: 171.004521 ± 18.957521, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #263: test_reward: 185.884511 ± 15.149909, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #264: test_reward: 208.660491 ± 7.008648, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #265: test_reward: 206.281041 ± 11.318119, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #266: test_reward: 193.611646 ± 31.551866, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #267: test_reward: 199.230998 ± 19.455892, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #268: test_reward: 207.938762 ± 10.587235, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #269: test_reward: 172.472154 ± 28.140981, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #270: test_reward: 190.077094 ± 25.574858, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #271: test_reward: 194.568109 ± 15.355589, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #272: test_reward: 184.374813 ± 27.913537, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #273: test_reward: 177.915031 ± 52.347304, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #274: test_reward: 188.496431 ± 24.367593, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #275: test_reward: 193.647335 ± 24.161325, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #276: test_reward: 179.495336 ± 24.330877, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #277: test_reward: 190.022707 ± 15.687221, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #278: test_reward: 200.906116 ± 13.366865, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #279: test_reward: 192.556910 ± 23.893213, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #280: test_reward: 202.309629 ± 21.929170, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #281: test_reward: 210.763299 ± 6.545416, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #282: test_reward: 198.423045 ± 24.037617, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #283: test_reward: 193.024175 ± 14.852606, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #284: test_reward: 206.614975 ± 9.196553, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #285: test_reward: 209.274362 ± 8.684996, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #286: test_reward: 167.810711 ± 23.134811, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #287: test_reward: 177.786085 ± 46.305412, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #288: test_reward: 206.196969 ± 16.849864, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #289: test_reward: 190.909641 ± 24.928989, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #290: test_reward: 191.226767 ± 20.888034, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #291: test_reward: 206.519376 ± 12.588339, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #292: test_reward: 201.630210 ± 15.417843, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #293: test_reward: 169.720713 ± 61.572338, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #294: test_reward: 194.535608 ± 30.182525, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #295: test_reward: 164.860412 ± 68.993225, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #296: test_reward: 181.496030 ± 28.222733, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #297: test_reward: 171.059967 ± 50.202254, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #298: test_reward: 180.384363 ± 33.651011, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #299: test_reward: 189.223729 ± 29.921802, best_reward: 213.462685 ± 3.755477 in #24
+Epoch #300: test_reward: 207.778695 ± 11.277564, best_reward: 213.462685 ± 3.755477 in #24
+Drug Cycling Training finished with result: InfoStats(gradient_step=47110, best_score=213.4626850470889, best_reward=213.4626850470889, best_reward_std=3.755476942058165, train_step=3000000, train_episode=6000, test_step=1505000, test_episode=3010, timing=TimingStats(total_time=2845.87468957901, train_time=2845.87468957901, train_time_collect=0.0, train_time_update=1753.5190720558167, test_time=0.0, update_speed=1054.1574479668286))
+Final testing result: CollectStats(n_collected_episodes=5, n_collected_steps=2500, collect_time=0.766740083694458, collect_speed=3260.5573298763875, returns=array([187.49935573, 191.04012221, 214.78512212, 204.95295323,
+       208.00404725]), returns_stat=SequenceSummaryStats(mean=201.25632010833309, std=10.352296074783226, max=214.78512211600358, min=187.49935573159806), lens=array([500, 500, 500, 500, 500]), lens_stat=SequenceSummaryStats(mean=500.0, std=0.0, max=500.0, min=500.0), pred_dist_std_array=array([[1.0309693],
+       [1.0309693],
+       [1.0309693],
+       ...,
+       [1.0608665],
+       [1.0654677],
+       [1.0736269]], dtype=float32), pred_dist_std_array_stat={0: SequenceSummaryStats(mean=1.0677191019058228, std=0.040963996201753616, max=1.1951501369476318, min=1.030969262123108)})
+Policy Action Space: Discrete(4)
+Loading best policy from: /mnt/vstor/SOM_CCCC_JGS25/sayyar/remarc/log/RL/best_policy_timing_rmf_N2_sig1.0_Ns1.0_seed1_e300.pth
+PPO done in 2870.4s
+Evaluating policies...
+{'dataset': 'rmf', 'N': 2, 'Ns': 1.0, 'sigma': 1.0, 'seed': 1, 'genotypes': 4, 'drugs': 4, 'L': 3, 'epochs': 300, 'mdp_s': 0.11193607602035627, 'rl_s': 2870.429484498047, 'fit_mdp': 0.3202118190126026, 'fit_rl': 0.25041251360290756, 'fit_best_single': 0.53217367093601, 'fit_random': 0.506694634127711}
+
+ dataset  N  Ns  sigma  seed  genotypes  drugs  L  epochs    mdp_s        rl_s  fit_mdp   fit_rl  fit_best_single  fit_random
+    rmf  2 1.0    1.0     1          4      4  3     300 0.111936 2870.429484 0.320212 0.250413         0.532174    0.506695
+Saved graph to /mnt/vstor/SOM_CCCC_JGS25/sayyar/remarc/log/runtime/N2_sig1.0_Ns1.0_seeds1_L3_epochs300_eval-runs20_eval-steps10000_runtime_comparison.png

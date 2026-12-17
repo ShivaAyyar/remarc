@@ -1,0 +1,29 @@
+{
+  "state_shape": [
+    4
+  ],
+  "num_actions": 4,
+  "lr": 0.0001,
+  "epochs": 300,
+  "train_steps_per_epoch": 10000,
+  "test_episodes": 5,
+  "batch_size": 64,
+  "buffer_size": 20000,
+  "dataset": "rmf",
+  "activation": "relu",
+  "reward_clip": false,
+  "gen_per_step": 10,
+  "ent_coef": 0.1,
+  "gamma": 0.99,
+  "gae_lambda": 0.95,
+  "delta_multiplier": 0.5,
+  "episode_steps": 500,
+  "reward_scale": 1509.6244065216956,
+  "random_start": true,
+  "landscape_amplification": 1.0,
+  "stochastic": true,
+  "n_frames": 1,
+  "delta_horizon": 1,
+  "signature": "timing_rmf_N2_sig1.0_Ns10.0_seed0_e300",
+  "timestamp": "2026-10-28_19-28-08"
+}

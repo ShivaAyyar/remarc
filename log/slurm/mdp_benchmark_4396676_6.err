@@ -1,0 +1,39 @@
+Traceback (most recent call last):
+  File "/mnt/vstor/SOM_CCCC_JGS25/sayyar/remarc/examples/mdp_benchmark.py", line 84, in <module>
+    main()
+    ~~~~^^
+  File "/mnt/vstor/SOM_CCCC_JGS25/sayyar/remarc/examples/mdp_benchmark.py", line 63, in main
+    mdp, total_s = solve_mdp(env, L)
+                   ~~~~~~~~~^^^^^^^^
+  File "/mnt/vstor/SOM_CCCC_JGS25/sayyar/remarc/examples/new_runtime_comparison_randgen.py", line 102, in solve_mdp
+    mdp.solve()
+    ~~~~~~~~~^^
+  File "/mnt/vstor/SOM_CCCC_JGS25/sayyar/remarc/remarc/agents/shepherd_eval.py", line 368, in solve
+    P, R = self.build_W_and_R()
+           ~~~~~~~~~~~~~~~~~~^^
+  File "/mnt/vstor/SOM_CCCC_JGS25/sayyar/remarc/examples/mdp_benchmark.py", line 51, in timed_build
+    P, R = build(self)
+           ~~~~~^^^^^^
+  File "/mnt/vstor/SOM_CCCC_JGS25/sayyar/remarc/remarc/agents/shepherd_eval.py", line 349, in build_W_and_R
+    W = self.build_transition_matrix(Omega)
+  File "/mnt/vstor/SOM_CCCC_JGS25/sayyar/remarc/remarc/agents/shepherd_eval.py", line 296, in build_transition_matrix
+    W = sparse_expm(Omega * self.dt)
+  File "/mnt/vstor/SOM_CCCC_JGS25/sayyar/remarc/.venv/lib/python3.13/site-packages/scipy/sparse/linalg/_matfuncs.py", line 591, in expm
+    return _expm(A, use_exact_onenorm='auto')
+  File "/mnt/vstor/SOM_CCCC_JGS25/sayyar/remarc/.venv/lib/python3.13/site-packages/scipy/sparse/linalg/_matfuncs.py", line 673, in _expm
+    X = _solve_P_Q(U, V, structure=structure)
+  File "/mnt/vstor/SOM_CCCC_JGS25/sayyar/remarc/.venv/lib/python3.13/site-packages/scipy/sparse/linalg/_matfuncs.py", line 707, in _solve_P_Q
+    return spsolve(Q, P)
+  File "/mnt/vstor/SOM_CCCC_JGS25/sayyar/remarc/.venv/lib/python3.13/site-packages/scipy/sparse/linalg/_dsolve/linsolve.py", line 295, in spsolve
+    Afactsolve = factorized(A)
+  File "/mnt/vstor/SOM_CCCC_JGS25/sayyar/remarc/.venv/lib/python3.13/site-packages/scipy/sparse/linalg/_dsolve/linsolve.py", line 606, in factorized
+    return splu(A).solve
+           ~~~~^^^
+  File "/mnt/vstor/SOM_CCCC_JGS25/sayyar/remarc/.venv/lib/python3.13/site-packages/scipy/sparse/linalg/_dsolve/linsolve.py", line 433, in splu
+    return _superlu.gstrf(N, A.nnz, A.data, indices, indptr,
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                          csc_construct_func=csc_construct_func,
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                          ilu=False, options=_options)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+MemoryError

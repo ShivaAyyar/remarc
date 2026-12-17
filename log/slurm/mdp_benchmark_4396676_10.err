@@ -1,0 +1,2 @@
+/var/spool/slurm/job4396715/slurm_script: line 18: 4077561 Killed                  python examples/mdp_benchmark.py --task "$SLURM_ARRAY_TASK_ID"
+[2026-12-10T00:49:02.083] error: Detected 1 oom_kill event in StepId=4396715.batch. Some of the step tasks have been OOM Killed.

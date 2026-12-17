@@ -1,0 +1,1200 @@
+
+Epoch #1:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #1: 100%|##########| 10000/10000 [00:07<00:00, 1275.50it/s][A
+Epoch #1: 100%|##########| 10000/10000 [00:07<00:00, 1275.50it/s, env_episode=16, env_step=10000, gradient_step=167, len=540, n/ep=16, n/st=10000, rew=-7.09][AEpoch #1: 10001it [00:07, 1275.50it/s, env_episode=16, env_step=10000, gradient_step=167, len=540, n/ep=16, n/st=10000, rew=-7.09]                           
+
+Epoch #2:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #2: 100%|##########| 10000/10000 [00:06<00:00, 1497.53it/s][A
+Epoch #2: 100%|##########| 10000/10000 [00:06<00:00, 1497.53it/s, env_episode=32, env_step=20000, gradient_step=324, len=375, n/ep=16, n/st=10000, rew=51.43][AEpoch #2: 10001it [00:06, 1497.58it/s, env_episode=32, env_step=20000, gradient_step=324, len=375, n/ep=16, n/st=10000, rew=51.43]                           
+
+Epoch #3:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #3: 100%|##########| 10000/10000 [00:06<00:00, 1529.28it/s][A
+Epoch #3: 100%|##########| 10000/10000 [00:06<00:00, 1529.28it/s, env_episode=48, env_step=30000, gradient_step=481, len=250, n/ep=16, n/st=10000, rew=84.74][AEpoch #3: 10001it [00:06, 1529.32it/s, env_episode=48, env_step=30000, gradient_step=481, len=250, n/ep=16, n/st=10000, rew=84.74]                           
+
+Epoch #4:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #4: 100%|##########| 10000/10000 [00:07<00:00, 1365.96it/s][A
+Epoch #4: 100%|##########| 10000/10000 [00:07<00:00, 1365.96it/s, env_episode=80, env_step=40000, gradient_step=638, len=312, n/ep=32, n/st=10000, rew=100.53][AEpoch #4: 10001it [00:07, 1366.02it/s, env_episode=80, env_step=40000, gradient_step=638, len=312, n/ep=32, n/st=10000, rew=100.53]                           
+
+Epoch #5:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #5: 100%|##########| 10000/10000 [00:06<00:00, 1449.57it/s][A
+Epoch #5: 100%|##########| 10000/10000 [00:06<00:00, 1449.57it/s, env_episode=96, env_step=50000, gradient_step=795, len=500, n/ep=16, n/st=10000, rew=96.01][AEpoch #5: 10001it [00:06, 1449.65it/s, env_episode=96, env_step=50000, gradient_step=795, len=500, n/ep=16, n/st=10000, rew=96.01]                           
+
+Epoch #6:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #6: 100%|##########| 10000/10000 [00:07<00:00, 1269.58it/s][A
+Epoch #6: 100%|##########| 10000/10000 [00:07<00:00, 1269.58it/s, env_episode=112, env_step=60000, gradient_step=952, len=375, n/ep=16, n/st=10000, rew=155.62][AEpoch #6: 10001it [00:07, 1269.65it/s, env_episode=112, env_step=60000, gradient_step=952, len=375, n/ep=16, n/st=10000, rew=155.62]                           
+
+Epoch #7:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #7: 100%|##########| 10000/10000 [00:08<00:00, 1214.28it/s][A
+Epoch #7: 100%|##########| 10000/10000 [00:08<00:00, 1214.28it/s, env_episode=128, env_step=70000, gradient_step=1109, len=250, n/ep=16, n/st=10000, rew=127.65][AEpoch #7: 10001it [00:08, 1214.26it/s, env_episode=128, env_step=70000, gradient_step=1109, len=250, n/ep=16, n/st=10000, rew=127.65]                           
+
+Epoch #8:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #8: 100%|##########| 10000/10000 [00:07<00:00, 1354.49it/s][A
+Epoch #8: 100%|##########| 10000/10000 [00:07<00:00, 1354.49it/s, env_episode=160, env_step=80000, gradient_step=1266, len=312, n/ep=32, n/st=10000, rew=118.02][AEpoch #8: 10001it [00:07, 1354.56it/s, env_episode=160, env_step=80000, gradient_step=1266, len=312, n/ep=32, n/st=10000, rew=118.02]                           
+
+Epoch #9:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #9: 100%|##########| 10000/10000 [00:06<00:00, 1448.07it/s][A
+Epoch #9: 100%|##########| 10000/10000 [00:06<00:00, 1448.07it/s, env_episode=176, env_step=90000, gradient_step=1423, len=500, n/ep=16, n/st=10000, rew=119.07][AEpoch #9: 10001it [00:06, 1448.16it/s, env_episode=176, env_step=90000, gradient_step=1423, len=500, n/ep=16, n/st=10000, rew=119.07]                           
+
+Epoch #10:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #10: 100%|##########| 10000/10000 [00:07<00:00, 1376.24it/s][A
+Epoch #10: 100%|##########| 10000/10000 [00:07<00:00, 1376.24it/s, env_episode=192, env_step=100000, gradient_step=1580, len=375, n/ep=16, n/st=10000, rew=137.39][AEpoch #10: 10001it [00:07, 1376.32it/s, env_episode=192, env_step=100000, gradient_step=1580, len=375, n/ep=16, n/st=10000, rew=137.39]                           
+
+Epoch #11:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #11: 100%|##########| 10000/10000 [00:07<00:00, 1410.07it/s][A
+Epoch #11: 100%|##########| 10000/10000 [00:07<00:00, 1410.07it/s, env_episode=208, env_step=110000, gradient_step=1737, len=250, n/ep=16, n/st=10000, rew=180.45][AEpoch #11: 10001it [00:07, 1410.15it/s, env_episode=208, env_step=110000, gradient_step=1737, len=250, n/ep=16, n/st=10000, rew=180.45]                           
+
+Epoch #12:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #12: 100%|##########| 10000/10000 [00:06<00:00, 1488.82it/s][A
+Epoch #12: 100%|##########| 10000/10000 [00:06<00:00, 1488.82it/s, env_episode=240, env_step=120000, gradient_step=1894, len=312, n/ep=32, n/st=10000, rew=186.24][AEpoch #12: 10001it [00:06, 1488.88it/s, env_episode=240, env_step=120000, gradient_step=1894, len=312, n/ep=32, n/st=10000, rew=186.24]                           
+
+Epoch #13:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #13: 100%|##########| 10000/10000 [00:06<00:00, 1454.08it/s][A
+Epoch #13: 100%|##########| 10000/10000 [00:06<00:00, 1454.08it/s, env_episode=256, env_step=130000, gradient_step=2051, len=500, n/ep=16, n/st=10000, rew=177.79][AEpoch #13: 10001it [00:06, 1454.18it/s, env_episode=256, env_step=130000, gradient_step=2051, len=500, n/ep=16, n/st=10000, rew=177.79]                           
+
+Epoch #14:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #14: 100%|##########| 10000/10000 [00:07<00:00, 1359.37it/s][A
+Epoch #14: 100%|##########| 10000/10000 [00:07<00:00, 1359.37it/s, env_episode=272, env_step=140000, gradient_step=2208, len=375, n/ep=16, n/st=10000, rew=183.86][AEpoch #14: 10001it [00:07, 1359.32it/s, env_episode=272, env_step=140000, gradient_step=2208, len=375, n/ep=16, n/st=10000, rew=183.86]                           
+
+Epoch #15:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #15: 100%|##########| 10000/10000 [00:07<00:00, 1415.44it/s][A
+Epoch #15: 100%|##########| 10000/10000 [00:07<00:00, 1415.44it/s, env_episode=288, env_step=150000, gradient_step=2365, len=250, n/ep=16, n/st=10000, rew=248.54][AEpoch #15: 10001it [00:07, 1415.52it/s, env_episode=288, env_step=150000, gradient_step=2365, len=250, n/ep=16, n/st=10000, rew=248.54]                           
+
+Epoch #16:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #16: 100%|##########| 10000/10000 [00:07<00:00, 1324.89it/s][A
+Epoch #16: 100%|##########| 10000/10000 [00:07<00:00, 1324.89it/s, env_episode=320, env_step=160000, gradient_step=2522, len=312, n/ep=32, n/st=10000, rew=180.96][AEpoch #16: 10001it [00:07, 1324.94it/s, env_episode=320, env_step=160000, gradient_step=2522, len=312, n/ep=32, n/st=10000, rew=180.96]                           
+
+Epoch #17:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #17: 100%|##########| 10000/10000 [00:06<00:00, 1521.00it/s][A
+Epoch #17: 100%|##########| 10000/10000 [00:06<00:00, 1521.00it/s, env_episode=336, env_step=170000, gradient_step=2679, len=500, n/ep=16, n/st=10000, rew=231.91][AEpoch #17: 10001it [00:06, 1521.10it/s, env_episode=336, env_step=170000, gradient_step=2679, len=500, n/ep=16, n/st=10000, rew=231.91]                           
+
+Epoch #18:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #18: 100%|##########| 10000/10000 [00:06<00:00, 1430.11it/s][A
+Epoch #18: 100%|##########| 10000/10000 [00:06<00:00, 1430.11it/s, env_episode=352, env_step=180000, gradient_step=2836, len=375, n/ep=16, n/st=10000, rew=224.93][AEpoch #18: 10001it [00:06, 1430.20it/s, env_episode=352, env_step=180000, gradient_step=2836, len=375, n/ep=16, n/st=10000, rew=224.93]                           
+
+Epoch #19:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #19: 100%|##########| 10000/10000 [00:07<00:00, 1289.98it/s][A
+Epoch #19: 100%|##########| 10000/10000 [00:07<00:00, 1289.98it/s, env_episode=368, env_step=190000, gradient_step=2993, len=250, n/ep=16, n/st=10000, rew=218.99][AEpoch #19: 10001it [00:07, 1290.04it/s, env_episode=368, env_step=190000, gradient_step=2993, len=250, n/ep=16, n/st=10000, rew=218.99]                           
+
+Epoch #20:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #20: 100%|##########| 10000/10000 [00:07<00:00, 1363.99it/s][A
+Epoch #20: 100%|##########| 10000/10000 [00:07<00:00, 1363.99it/s, env_episode=400, env_step=200000, gradient_step=3150, len=312, n/ep=32, n/st=10000, rew=226.29][AEpoch #20: 10001it [00:07, 1364.07it/s, env_episode=400, env_step=200000, gradient_step=3150, len=312, n/ep=32, n/st=10000, rew=226.29]                           
+
+Epoch #21:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #21: 100%|##########| 10000/10000 [00:08<00:00, 1233.63it/s][A
+Epoch #21: 100%|##########| 10000/10000 [00:08<00:00, 1233.63it/s, env_episode=416, env_step=210000, gradient_step=3307, len=500, n/ep=16, n/st=10000, rew=285.23][AEpoch #21: 10001it [00:08, 1233.60it/s, env_episode=416, env_step=210000, gradient_step=3307, len=500, n/ep=16, n/st=10000, rew=285.23]                           
+
+Epoch #22:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #22: 100%|##########| 10000/10000 [00:07<00:00, 1293.70it/s][A
+Epoch #22: 100%|##########| 10000/10000 [00:07<00:00, 1293.70it/s, env_episode=432, env_step=220000, gradient_step=3464, len=375, n/ep=16, n/st=10000, rew=283.92][AEpoch #22: 10001it [00:07, 1293.78it/s, env_episode=432, env_step=220000, gradient_step=3464, len=375, n/ep=16, n/st=10000, rew=283.92]                           
+
+Epoch #23:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #23: 100%|##########| 10000/10000 [00:06<00:00, 1431.52it/s][A
+Epoch #23: 100%|##########| 10000/10000 [00:06<00:00, 1431.52it/s, env_episode=448, env_step=230000, gradient_step=3621, len=250, n/ep=16, n/st=10000, rew=201.37][AEpoch #23: 10001it [00:06, 1431.58it/s, env_episode=448, env_step=230000, gradient_step=3621, len=250, n/ep=16, n/st=10000, rew=201.37]                           
+
+Epoch #24:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #24: 100%|##########| 10000/10000 [00:07<00:00, 1395.40it/s][A
+Epoch #24: 100%|##########| 10000/10000 [00:07<00:00, 1395.40it/s, env_episode=480, env_step=240000, gradient_step=3778, len=312, n/ep=32, n/st=10000, rew=231.66][AEpoch #24: 10001it [00:07, 1395.49it/s, env_episode=480, env_step=240000, gradient_step=3778, len=312, n/ep=32, n/st=10000, rew=231.66]                           
+
+Epoch #25:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #25: 100%|##########| 10000/10000 [00:07<00:00, 1354.18it/s][A
+Epoch #25: 100%|##########| 10000/10000 [00:07<00:00, 1354.18it/s, env_episode=496, env_step=250000, gradient_step=3935, len=500, n/ep=16, n/st=10000, rew=206.10][AEpoch #25: 10001it [00:07, 1354.27it/s, env_episode=496, env_step=250000, gradient_step=3935, len=500, n/ep=16, n/st=10000, rew=206.10]                           
+
+Epoch #26:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #26: 100%|##########| 10000/10000 [00:07<00:00, 1359.20it/s][A
+Epoch #26: 100%|##########| 10000/10000 [00:07<00:00, 1359.20it/s, env_episode=512, env_step=260000, gradient_step=4092, len=375, n/ep=16, n/st=10000, rew=215.60][AEpoch #26: 10001it [00:07, 1359.27it/s, env_episode=512, env_step=260000, gradient_step=4092, len=375, n/ep=16, n/st=10000, rew=215.60]                           
+
+Epoch #27:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #27: 100%|##########| 10000/10000 [00:07<00:00, 1312.80it/s][A
+Epoch #27: 100%|##########| 10000/10000 [00:07<00:00, 1312.80it/s, env_episode=528, env_step=270000, gradient_step=4249, len=250, n/ep=16, n/st=10000, rew=233.59][AEpoch #27: 10001it [00:07, 1312.88it/s, env_episode=528, env_step=270000, gradient_step=4249, len=250, n/ep=16, n/st=10000, rew=233.59]                           
+
+Epoch #28:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #28: 100%|##########| 10000/10000 [00:07<00:00, 1307.17it/s][A
+Epoch #28: 100%|##########| 10000/10000 [00:07<00:00, 1307.17it/s, env_episode=560, env_step=280000, gradient_step=4406, len=312, n/ep=32, n/st=10000, rew=240.28][AEpoch #28: 10001it [00:07, 1307.13it/s, env_episode=560, env_step=280000, gradient_step=4406, len=312, n/ep=32, n/st=10000, rew=240.28]                           
+
+Epoch #29:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #29: 100%|##########| 10000/10000 [00:07<00:00, 1427.17it/s][A
+Epoch #29: 100%|##########| 10000/10000 [00:07<00:00, 1427.17it/s, env_episode=576, env_step=290000, gradient_step=4563, len=500, n/ep=16, n/st=10000, rew=206.70][AEpoch #29: 10001it [00:07, 1427.25it/s, env_episode=576, env_step=290000, gradient_step=4563, len=500, n/ep=16, n/st=10000, rew=206.70]                           
+
+Epoch #30:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #30: 100%|##########| 10000/10000 [00:07<00:00, 1312.22it/s][A
+Epoch #30: 100%|##########| 10000/10000 [00:07<00:00, 1312.22it/s, env_episode=592, env_step=300000, gradient_step=4720, len=375, n/ep=16, n/st=10000, rew=174.82][AEpoch #30: 10001it [00:07, 1312.28it/s, env_episode=592, env_step=300000, gradient_step=4720, len=375, n/ep=16, n/st=10000, rew=174.82]                           
+
+Epoch #31:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #31: 100%|##########| 10000/10000 [00:07<00:00, 1302.24it/s][A
+Epoch #31: 100%|##########| 10000/10000 [00:07<00:00, 1302.24it/s, env_episode=608, env_step=310000, gradient_step=4877, len=250, n/ep=16, n/st=10000, rew=253.45][AEpoch #31: 10001it [00:07, 1302.32it/s, env_episode=608, env_step=310000, gradient_step=4877, len=250, n/ep=16, n/st=10000, rew=253.45]                           
+
+Epoch #32:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #32: 100%|##########| 10000/10000 [00:07<00:00, 1372.39it/s][A
+Epoch #32: 100%|##########| 10000/10000 [00:07<00:00, 1372.39it/s, env_episode=640, env_step=320000, gradient_step=5034, len=312, n/ep=32, n/st=10000, rew=220.92][AEpoch #32: 10001it [00:07, 1372.48it/s, env_episode=640, env_step=320000, gradient_step=5034, len=312, n/ep=32, n/st=10000, rew=220.92]                           
+
+Epoch #33:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #33: 100%|##########| 10000/10000 [00:07<00:00, 1360.35it/s][A
+Epoch #33: 100%|##########| 10000/10000 [00:07<00:00, 1360.35it/s, env_episode=656, env_step=330000, gradient_step=5191, len=500, n/ep=16, n/st=10000, rew=224.92][AEpoch #33: 10001it [00:07, 1360.41it/s, env_episode=656, env_step=330000, gradient_step=5191, len=500, n/ep=16, n/st=10000, rew=224.92]                           
+
+Epoch #34:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #34: 100%|##########| 10000/10000 [00:07<00:00, 1318.24it/s][A
+Epoch #34: 100%|##########| 10000/10000 [00:07<00:00, 1318.24it/s, env_episode=672, env_step=340000, gradient_step=5348, len=375, n/ep=16, n/st=10000, rew=191.47][AEpoch #34: 10001it [00:07, 1318.32it/s, env_episode=672, env_step=340000, gradient_step=5348, len=375, n/ep=16, n/st=10000, rew=191.47]                           
+
+Epoch #35:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #35: 100%|##########| 10000/10000 [00:08<00:00, 1144.70it/s][A
+Epoch #35: 100%|##########| 10000/10000 [00:08<00:00, 1144.70it/s, env_episode=688, env_step=350000, gradient_step=5505, len=250, n/ep=16, n/st=10000, rew=208.65][AEpoch #35: 10001it [00:08, 1144.70it/s, env_episode=688, env_step=350000, gradient_step=5505, len=250, n/ep=16, n/st=10000, rew=208.65]                           
+
+Epoch #36:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #36: 100%|##########| 10000/10000 [00:07<00:00, 1303.74it/s][A
+Epoch #36: 100%|##########| 10000/10000 [00:07<00:00, 1303.74it/s, env_episode=720, env_step=360000, gradient_step=5662, len=312, n/ep=32, n/st=10000, rew=215.99][AEpoch #36: 10001it [00:07, 1303.81it/s, env_episode=720, env_step=360000, gradient_step=5662, len=312, n/ep=32, n/st=10000, rew=215.99]                           
+
+Epoch #37:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #37: 100%|##########| 10000/10000 [00:07<00:00, 1358.10it/s][A
+Epoch #37: 100%|##########| 10000/10000 [00:07<00:00, 1358.10it/s, env_episode=736, env_step=370000, gradient_step=5819, len=500, n/ep=16, n/st=10000, rew=233.74][AEpoch #37: 10001it [00:07, 1358.18it/s, env_episode=736, env_step=370000, gradient_step=5819, len=500, n/ep=16, n/st=10000, rew=233.74]                           
+
+Epoch #38:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #38: 100%|##########| 10000/10000 [00:07<00:00, 1375.34it/s][A
+Epoch #38: 100%|##########| 10000/10000 [00:07<00:00, 1375.34it/s, env_episode=752, env_step=380000, gradient_step=5976, len=375, n/ep=16, n/st=10000, rew=212.00][AEpoch #38: 10001it [00:07, 1375.43it/s, env_episode=752, env_step=380000, gradient_step=5976, len=375, n/ep=16, n/st=10000, rew=212.00]                           
+
+Epoch #39:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #39: 100%|##########| 10000/10000 [00:07<00:00, 1374.96it/s][A
+Epoch #39: 100%|##########| 10000/10000 [00:07<00:00, 1374.96it/s, env_episode=768, env_step=390000, gradient_step=6133, len=250, n/ep=16, n/st=10000, rew=229.98][AEpoch #39: 10001it [00:07, 1375.05it/s, env_episode=768, env_step=390000, gradient_step=6133, len=250, n/ep=16, n/st=10000, rew=229.98]                           
+
+Epoch #40:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #40: 100%|##########| 10000/10000 [00:06<00:00, 1439.43it/s][A
+Epoch #40: 100%|##########| 10000/10000 [00:06<00:00, 1439.43it/s, env_episode=800, env_step=400000, gradient_step=6290, len=312, n/ep=32, n/st=10000, rew=208.58][AEpoch #40: 10001it [00:06, 1439.52it/s, env_episode=800, env_step=400000, gradient_step=6290, len=312, n/ep=32, n/st=10000, rew=208.58]                           
+
+Epoch #41:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #41: 100%|##########| 10000/10000 [00:07<00:00, 1417.40it/s][A
+Epoch #41: 100%|##########| 10000/10000 [00:07<00:00, 1417.40it/s, env_episode=816, env_step=410000, gradient_step=6447, len=500, n/ep=16, n/st=10000, rew=184.87][AEpoch #41: 10001it [00:07, 1417.48it/s, env_episode=816, env_step=410000, gradient_step=6447, len=500, n/ep=16, n/st=10000, rew=184.87]                           
+
+Epoch #42:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #42: 100%|##########| 10000/10000 [00:07<00:00, 1271.02it/s][A
+Epoch #42: 100%|##########| 10000/10000 [00:07<00:00, 1271.02it/s, env_episode=832, env_step=420000, gradient_step=6604, len=375, n/ep=16, n/st=10000, rew=222.48][AEpoch #42: 10001it [00:07, 1271.01it/s, env_episode=832, env_step=420000, gradient_step=6604, len=375, n/ep=16, n/st=10000, rew=222.48]                           
+
+Epoch #43:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #43: 100%|##########| 10000/10000 [00:07<00:00, 1385.43it/s][A
+Epoch #43: 100%|##########| 10000/10000 [00:07<00:00, 1385.43it/s, env_episode=848, env_step=430000, gradient_step=6761, len=250, n/ep=16, n/st=10000, rew=241.23][AEpoch #43: 10001it [00:07, 1385.49it/s, env_episode=848, env_step=430000, gradient_step=6761, len=250, n/ep=16, n/st=10000, rew=241.23]                           
+
+Epoch #44:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #44: 100%|##########| 10000/10000 [00:07<00:00, 1328.69it/s][A
+Epoch #44: 100%|##########| 10000/10000 [00:07<00:00, 1328.69it/s, env_episode=880, env_step=440000, gradient_step=6918, len=312, n/ep=32, n/st=10000, rew=203.65][AEpoch #44: 10001it [00:07, 1328.77it/s, env_episode=880, env_step=440000, gradient_step=6918, len=312, n/ep=32, n/st=10000, rew=203.65]                           
+
+Epoch #45:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #45: 100%|##########| 10000/10000 [00:07<00:00, 1355.98it/s][A
+Epoch #45: 100%|##########| 10000/10000 [00:07<00:00, 1355.98it/s, env_episode=896, env_step=450000, gradient_step=7075, len=500, n/ep=16, n/st=10000, rew=202.03][AEpoch #45: 10001it [00:07, 1356.07it/s, env_episode=896, env_step=450000, gradient_step=7075, len=500, n/ep=16, n/st=10000, rew=202.03]                           
+
+Epoch #46:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #46: 100%|##########| 10000/10000 [00:07<00:00, 1388.64it/s][A
+Epoch #46: 100%|##########| 10000/10000 [00:07<00:00, 1388.64it/s, env_episode=912, env_step=460000, gradient_step=7232, len=375, n/ep=16, n/st=10000, rew=222.53][AEpoch #46: 10001it [00:07, 1388.70it/s, env_episode=912, env_step=460000, gradient_step=7232, len=375, n/ep=16, n/st=10000, rew=222.53]                           
+
+Epoch #47:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #47: 100%|##########| 10000/10000 [00:07<00:00, 1271.70it/s][A
+Epoch #47: 100%|##########| 10000/10000 [00:07<00:00, 1271.70it/s, env_episode=928, env_step=470000, gradient_step=7389, len=250, n/ep=16, n/st=10000, rew=216.90][AEpoch #47: 10001it [00:07, 1271.78it/s, env_episode=928, env_step=470000, gradient_step=7389, len=250, n/ep=16, n/st=10000, rew=216.90]                           
+
+Epoch #48:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #48: 100%|##########| 10000/10000 [00:07<00:00, 1363.99it/s][A
+Epoch #48: 100%|##########| 10000/10000 [00:07<00:00, 1363.99it/s, env_episode=960, env_step=480000, gradient_step=7546, len=312, n/ep=32, n/st=10000, rew=217.21][AEpoch #48: 10001it [00:07, 1364.08it/s, env_episode=960, env_step=480000, gradient_step=7546, len=312, n/ep=32, n/st=10000, rew=217.21]                           
+
+Epoch #49:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #49: 100%|##########| 10000/10000 [00:08<00:00, 1227.65it/s][A
+Epoch #49: 100%|##########| 10000/10000 [00:08<00:00, 1227.65it/s, env_episode=976, env_step=490000, gradient_step=7703, len=500, n/ep=16, n/st=10000, rew=185.73][AEpoch #49: 10001it [00:08, 1227.64it/s, env_episode=976, env_step=490000, gradient_step=7703, len=500, n/ep=16, n/st=10000, rew=185.73]                           
+
+Epoch #50:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #50: 100%|##########| 10000/10000 [00:07<00:00, 1264.62it/s][A
+Epoch #50: 100%|##########| 10000/10000 [00:07<00:00, 1264.62it/s, env_episode=992, env_step=500000, gradient_step=7860, len=375, n/ep=16, n/st=10000, rew=230.79][AEpoch #50: 10001it [00:07, 1264.68it/s, env_episode=992, env_step=500000, gradient_step=7860, len=375, n/ep=16, n/st=10000, rew=230.79]                           
+
+Epoch #51:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #51: 100%|##########| 10000/10000 [00:07<00:00, 1282.81it/s][A
+Epoch #51: 100%|##########| 10000/10000 [00:07<00:00, 1282.81it/s, env_episode=1008, env_step=510000, gradient_step=8017, len=250, n/ep=16, n/st=10000, rew=225.11][AEpoch #51: 10001it [00:07, 1282.89it/s, env_episode=1008, env_step=510000, gradient_step=8017, len=250, n/ep=16, n/st=10000, rew=225.11]                           
+
+Epoch #52:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #52: 100%|##########| 10000/10000 [00:07<00:00, 1371.69it/s][A
+Epoch #52: 100%|##########| 10000/10000 [00:07<00:00, 1371.69it/s, env_episode=1040, env_step=520000, gradient_step=8174, len=312, n/ep=32, n/st=10000, rew=222.05][AEpoch #52: 10001it [00:07, 1371.78it/s, env_episode=1040, env_step=520000, gradient_step=8174, len=312, n/ep=32, n/st=10000, rew=222.05]                           
+
+Epoch #53:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #53: 100%|##########| 10000/10000 [00:08<00:00, 1202.57it/s][A
+Epoch #53: 100%|##########| 10000/10000 [00:08<00:00, 1202.57it/s, env_episode=1056, env_step=530000, gradient_step=8331, len=500, n/ep=16, n/st=10000, rew=247.06][AEpoch #53: 10001it [00:08, 1202.63it/s, env_episode=1056, env_step=530000, gradient_step=8331, len=500, n/ep=16, n/st=10000, rew=247.06]                           
+
+Epoch #54:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #54: 100%|##########| 10000/10000 [00:07<00:00, 1250.64it/s][A
+Epoch #54: 100%|##########| 10000/10000 [00:07<00:00, 1250.64it/s, env_episode=1072, env_step=540000, gradient_step=8488, len=375, n/ep=16, n/st=10000, rew=233.37][AEpoch #54: 10001it [00:07, 1250.73it/s, env_episode=1072, env_step=540000, gradient_step=8488, len=375, n/ep=16, n/st=10000, rew=233.37]                           
+
+Epoch #55:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #55: 100%|##########| 10000/10000 [00:07<00:00, 1254.47it/s][A
+Epoch #55: 100%|##########| 10000/10000 [00:07<00:00, 1254.47it/s, env_episode=1088, env_step=550000, gradient_step=8645, len=250, n/ep=16, n/st=10000, rew=233.68][AEpoch #55: 10001it [00:07, 1254.54it/s, env_episode=1088, env_step=550000, gradient_step=8645, len=250, n/ep=16, n/st=10000, rew=233.68]                           
+
+Epoch #56:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #56: 100%|##########| 10000/10000 [00:08<00:00, 1153.57it/s][A
+Epoch #56: 100%|##########| 10000/10000 [00:08<00:00, 1153.57it/s, env_episode=1120, env_step=560000, gradient_step=8802, len=312, n/ep=32, n/st=10000, rew=232.18][AEpoch #56: 10001it [00:08, 1153.51it/s, env_episode=1120, env_step=560000, gradient_step=8802, len=312, n/ep=32, n/st=10000, rew=232.18]                           
+
+Epoch #57:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #57: 100%|##########| 10000/10000 [00:08<00:00, 1158.42it/s][A
+Epoch #57: 100%|##########| 10000/10000 [00:08<00:00, 1158.42it/s, env_episode=1136, env_step=570000, gradient_step=8959, len=500, n/ep=16, n/st=10000, rew=170.81][AEpoch #57: 10001it [00:08, 1158.50it/s, env_episode=1136, env_step=570000, gradient_step=8959, len=500, n/ep=16, n/st=10000, rew=170.81]                           
+
+Epoch #58:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #58: 100%|##########| 10000/10000 [00:09<00:00, 1080.37it/s][A
+Epoch #58: 100%|##########| 10000/10000 [00:09<00:00, 1080.37it/s, env_episode=1152, env_step=580000, gradient_step=9116, len=375, n/ep=16, n/st=10000, rew=201.23][AEpoch #58: 10001it [00:09, 1080.45it/s, env_episode=1152, env_step=580000, gradient_step=9116, len=375, n/ep=16, n/st=10000, rew=201.23]                           
+
+Epoch #59:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #59: 100%|##########| 10000/10000 [00:08<00:00, 1174.54it/s][A
+Epoch #59: 100%|##########| 10000/10000 [00:08<00:00, 1174.54it/s, env_episode=1168, env_step=590000, gradient_step=9273, len=250, n/ep=16, n/st=10000, rew=251.15][AEpoch #59: 10001it [00:08, 1174.60it/s, env_episode=1168, env_step=590000, gradient_step=9273, len=250, n/ep=16, n/st=10000, rew=251.15]                           
+
+Epoch #60:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #60: 100%|##########| 10000/10000 [00:08<00:00, 1233.76it/s][A
+Epoch #60: 100%|##########| 10000/10000 [00:08<00:00, 1233.76it/s, env_episode=1200, env_step=600000, gradient_step=9430, len=312, n/ep=32, n/st=10000, rew=247.56][AEpoch #60: 10001it [00:08, 1233.83it/s, env_episode=1200, env_step=600000, gradient_step=9430, len=312, n/ep=32, n/st=10000, rew=247.56]                           
+
+Epoch #61:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #61: 100%|##########| 10000/10000 [00:08<00:00, 1225.85it/s][A
+Epoch #61: 100%|##########| 10000/10000 [00:08<00:00, 1225.85it/s, env_episode=1216, env_step=610000, gradient_step=9587, len=500, n/ep=16, n/st=10000, rew=225.62][AEpoch #61: 10001it [00:08, 1225.93it/s, env_episode=1216, env_step=610000, gradient_step=9587, len=500, n/ep=16, n/st=10000, rew=225.62]                           
+
+Epoch #62:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #62: 100%|##########| 10000/10000 [00:07<00:00, 1273.50it/s][A
+Epoch #62: 100%|##########| 10000/10000 [00:07<00:00, 1273.50it/s, env_episode=1232, env_step=620000, gradient_step=9744, len=375, n/ep=16, n/st=10000, rew=211.77][AEpoch #62: 10001it [00:07, 1273.56it/s, env_episode=1232, env_step=620000, gradient_step=9744, len=375, n/ep=16, n/st=10000, rew=211.77]                           
+
+Epoch #63:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #63: 100%|##########| 10000/10000 [00:08<00:00, 1171.25it/s][A
+Epoch #63: 100%|##########| 10000/10000 [00:08<00:00, 1171.25it/s, env_episode=1248, env_step=630000, gradient_step=9901, len=250, n/ep=16, n/st=10000, rew=190.20][AEpoch #63: 10001it [00:08, 1171.24it/s, env_episode=1248, env_step=630000, gradient_step=9901, len=250, n/ep=16, n/st=10000, rew=190.20]                           
+
+Epoch #64:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #64: 100%|##########| 10000/10000 [00:08<00:00, 1157.55it/s][A
+Epoch #64: 100%|##########| 10000/10000 [00:08<00:00, 1157.55it/s, env_episode=1280, env_step=640000, gradient_step=10058, len=312, n/ep=32, n/st=10000, rew=209.04][AEpoch #64: 10001it [00:08, 1157.63it/s, env_episode=1280, env_step=640000, gradient_step=10058, len=312, n/ep=32, n/st=10000, rew=209.04]                           
+
+Epoch #65:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #65: 100%|##########| 10000/10000 [00:08<00:00, 1171.36it/s][A
+Epoch #65: 100%|##########| 10000/10000 [00:08<00:00, 1171.36it/s, env_episode=1296, env_step=650000, gradient_step=10215, len=500, n/ep=16, n/st=10000, rew=245.14][AEpoch #65: 10001it [00:08, 1171.42it/s, env_episode=1296, env_step=650000, gradient_step=10215, len=500, n/ep=16, n/st=10000, rew=245.14]                           
+
+Epoch #66:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #66: 100%|##########| 10000/10000 [00:08<00:00, 1239.51it/s][A
+Epoch #66: 100%|##########| 10000/10000 [00:08<00:00, 1239.51it/s, env_episode=1312, env_step=660000, gradient_step=10372, len=375, n/ep=16, n/st=10000, rew=212.25][AEpoch #66: 10001it [00:08, 1239.59it/s, env_episode=1312, env_step=660000, gradient_step=10372, len=375, n/ep=16, n/st=10000, rew=212.25]                           
+
+Epoch #67:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #67: 100%|##########| 10000/10000 [00:08<00:00, 1163.89it/s][A
+Epoch #67: 100%|##########| 10000/10000 [00:08<00:00, 1163.89it/s, env_episode=1328, env_step=670000, gradient_step=10529, len=250, n/ep=16, n/st=10000, rew=238.07][AEpoch #67: 10001it [00:08, 1163.97it/s, env_episode=1328, env_step=670000, gradient_step=10529, len=250, n/ep=16, n/st=10000, rew=238.07]                           
+
+Epoch #68:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #68: 100%|##########| 10000/10000 [00:08<00:00, 1183.09it/s][A
+Epoch #68: 100%|##########| 10000/10000 [00:08<00:00, 1183.09it/s, env_episode=1360, env_step=680000, gradient_step=10686, len=312, n/ep=32, n/st=10000, rew=242.95][AEpoch #68: 10001it [00:08, 1183.15it/s, env_episode=1360, env_step=680000, gradient_step=10686, len=312, n/ep=32, n/st=10000, rew=242.95]                           
+
+Epoch #69:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #69: 100%|##########| 10000/10000 [00:08<00:00, 1219.70it/s][A
+Epoch #69: 100%|##########| 10000/10000 [00:08<00:00, 1219.70it/s, env_episode=1376, env_step=690000, gradient_step=10843, len=500, n/ep=16, n/st=10000, rew=220.86][AEpoch #69: 10001it [00:08, 1219.78it/s, env_episode=1376, env_step=690000, gradient_step=10843, len=500, n/ep=16, n/st=10000, rew=220.86]                           
+
+Epoch #70:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #70: 100%|##########| 10000/10000 [00:08<00:00, 1155.24it/s][A
+Epoch #70: 100%|##########| 10000/10000 [00:08<00:00, 1155.24it/s, env_episode=1392, env_step=700000, gradient_step=11000, len=375, n/ep=16, n/st=10000, rew=208.80][AEpoch #70: 10001it [00:08, 1155.24it/s, env_episode=1392, env_step=700000, gradient_step=11000, len=375, n/ep=16, n/st=10000, rew=208.80]                           
+
+Epoch #71:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #71: 100%|##########| 10000/10000 [00:08<00:00, 1221.02it/s][A
+Epoch #71: 100%|##########| 10000/10000 [00:08<00:00, 1221.02it/s, env_episode=1408, env_step=710000, gradient_step=11157, len=250, n/ep=16, n/st=10000, rew=202.16][AEpoch #71: 10001it [00:08, 1221.07it/s, env_episode=1408, env_step=710000, gradient_step=11157, len=250, n/ep=16, n/st=10000, rew=202.16]                           
+
+Epoch #72:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #72: 100%|##########| 10000/10000 [00:07<00:00, 1257.65it/s][A
+Epoch #72: 100%|##########| 10000/10000 [00:07<00:00, 1257.65it/s, env_episode=1440, env_step=720000, gradient_step=11314, len=312, n/ep=32, n/st=10000, rew=213.84][AEpoch #72: 10001it [00:07, 1257.73it/s, env_episode=1440, env_step=720000, gradient_step=11314, len=312, n/ep=32, n/st=10000, rew=213.84]                           
+
+Epoch #73:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #73: 100%|##########| 10000/10000 [00:08<00:00, 1173.50it/s][A
+Epoch #73: 100%|##########| 10000/10000 [00:08<00:00, 1173.50it/s, env_episode=1456, env_step=730000, gradient_step=11471, len=500, n/ep=16, n/st=10000, rew=233.82][AEpoch #73: 10001it [00:08, 1173.58it/s, env_episode=1456, env_step=730000, gradient_step=11471, len=500, n/ep=16, n/st=10000, rew=233.82]                           
+
+Epoch #74:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #74: 100%|##########| 10000/10000 [00:08<00:00, 1154.07it/s][A
+Epoch #74: 100%|##########| 10000/10000 [00:08<00:00, 1154.07it/s, env_episode=1472, env_step=740000, gradient_step=11628, len=375, n/ep=16, n/st=10000, rew=214.87][AEpoch #74: 10001it [00:08, 1154.14it/s, env_episode=1472, env_step=740000, gradient_step=11628, len=375, n/ep=16, n/st=10000, rew=214.87]                           
+
+Epoch #75:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #75: 100%|##########| 10000/10000 [00:08<00:00, 1179.91it/s][A
+Epoch #75: 100%|##########| 10000/10000 [00:08<00:00, 1179.91it/s, env_episode=1488, env_step=750000, gradient_step=11785, len=250, n/ep=16, n/st=10000, rew=196.03][AEpoch #75: 10001it [00:08, 1179.99it/s, env_episode=1488, env_step=750000, gradient_step=11785, len=250, n/ep=16, n/st=10000, rew=196.03]                           
+
+Epoch #76:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #76: 100%|##########| 10000/10000 [00:08<00:00, 1172.52it/s][A
+Epoch #76: 100%|##########| 10000/10000 [00:08<00:00, 1172.52it/s, env_episode=1520, env_step=760000, gradient_step=11942, len=312, n/ep=32, n/st=10000, rew=224.86][AEpoch #76: 10001it [00:08, 1172.59it/s, env_episode=1520, env_step=760000, gradient_step=11942, len=312, n/ep=32, n/st=10000, rew=224.86]                           
+
+Epoch #77:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #77: 100%|##########| 10000/10000 [00:10<00:00, 919.67it/s][A
+Epoch #77: 100%|##########| 10000/10000 [00:10<00:00, 919.67it/s, env_episode=1536, env_step=770000, gradient_step=12099, len=500, n/ep=16, n/st=10000, rew=229.94][AEpoch #77: 10001it [00:10, 919.65it/s, env_episode=1536, env_step=770000, gradient_step=12099, len=500, n/ep=16, n/st=10000, rew=229.94]                           
+
+Epoch #78:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #78: 100%|##########| 10000/10000 [00:08<00:00, 1132.20it/s][A
+Epoch #78: 100%|##########| 10000/10000 [00:08<00:00, 1132.20it/s, env_episode=1552, env_step=780000, gradient_step=12256, len=375, n/ep=16, n/st=10000, rew=249.89][AEpoch #78: 10001it [00:08, 1132.28it/s, env_episode=1552, env_step=780000, gradient_step=12256, len=375, n/ep=16, n/st=10000, rew=249.89]                           
+
+Epoch #79:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #79: 100%|##########| 10000/10000 [00:08<00:00, 1154.09it/s][A
+Epoch #79: 100%|##########| 10000/10000 [00:08<00:00, 1154.09it/s, env_episode=1568, env_step=790000, gradient_step=12413, len=250, n/ep=16, n/st=10000, rew=189.07][AEpoch #79: 10001it [00:08, 1154.16it/s, env_episode=1568, env_step=790000, gradient_step=12413, len=250, n/ep=16, n/st=10000, rew=189.07]                           
+
+Epoch #80:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #80: 100%|##########| 10000/10000 [00:08<00:00, 1142.10it/s][A
+Epoch #80: 100%|##########| 10000/10000 [00:08<00:00, 1142.10it/s, env_episode=1600, env_step=800000, gradient_step=12570, len=312, n/ep=32, n/st=10000, rew=227.71][AEpoch #80: 10001it [00:08, 1142.16it/s, env_episode=1600, env_step=800000, gradient_step=12570, len=312, n/ep=32, n/st=10000, rew=227.71]                           
+
+Epoch #81:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #81: 100%|##########| 10000/10000 [00:08<00:00, 1125.26it/s][A
+Epoch #81: 100%|##########| 10000/10000 [00:08<00:00, 1125.26it/s, env_episode=1616, env_step=810000, gradient_step=12727, len=500, n/ep=16, n/st=10000, rew=208.25][AEpoch #81: 10001it [00:08, 1125.34it/s, env_episode=1616, env_step=810000, gradient_step=12727, len=500, n/ep=16, n/st=10000, rew=208.25]                           
+
+Epoch #82:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #82: 100%|##########| 10000/10000 [00:08<00:00, 1147.89it/s][A
+Epoch #82: 100%|##########| 10000/10000 [00:08<00:00, 1147.89it/s, env_episode=1632, env_step=820000, gradient_step=12884, len=375, n/ep=16, n/st=10000, rew=263.15][AEpoch #82: 10001it [00:08, 1147.96it/s, env_episode=1632, env_step=820000, gradient_step=12884, len=375, n/ep=16, n/st=10000, rew=263.15]                           
+
+Epoch #83:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #83: 100%|##########| 10000/10000 [00:08<00:00, 1184.93it/s][A
+Epoch #83: 100%|##########| 10000/10000 [00:08<00:00, 1184.93it/s, env_episode=1648, env_step=830000, gradient_step=13041, len=250, n/ep=16, n/st=10000, rew=211.23][AEpoch #83: 10001it [00:08, 1184.99it/s, env_episode=1648, env_step=830000, gradient_step=13041, len=250, n/ep=16, n/st=10000, rew=211.23]                           
+
+Epoch #84:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #84: 100%|##########| 10000/10000 [00:09<00:00, 1069.23it/s][A
+Epoch #84: 100%|##########| 10000/10000 [00:09<00:00, 1069.23it/s, env_episode=1680, env_step=840000, gradient_step=13198, len=312, n/ep=32, n/st=10000, rew=213.56][AEpoch #84: 10001it [00:09, 1069.23it/s, env_episode=1680, env_step=840000, gradient_step=13198, len=312, n/ep=32, n/st=10000, rew=213.56]                           
+
+Epoch #85:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #85: 100%|##########| 10000/10000 [00:08<00:00, 1192.91it/s][A
+Epoch #85: 100%|##########| 10000/10000 [00:08<00:00, 1192.91it/s, env_episode=1696, env_step=850000, gradient_step=13355, len=500, n/ep=16, n/st=10000, rew=272.38][AEpoch #85: 10001it [00:08, 1192.99it/s, env_episode=1696, env_step=850000, gradient_step=13355, len=500, n/ep=16, n/st=10000, rew=272.38]                           
+
+Epoch #86:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #86: 100%|##########| 10000/10000 [00:09<00:00, 1077.91it/s][A
+Epoch #86: 100%|##########| 10000/10000 [00:09<00:00, 1077.91it/s, env_episode=1712, env_step=860000, gradient_step=13512, len=375, n/ep=16, n/st=10000, rew=186.05][AEpoch #86: 10001it [00:09, 1077.98it/s, env_episode=1712, env_step=860000, gradient_step=13512, len=375, n/ep=16, n/st=10000, rew=186.05]                           
+
+Epoch #87:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #87: 100%|##########| 10000/10000 [00:08<00:00, 1179.29it/s][A
+Epoch #87: 100%|##########| 10000/10000 [00:08<00:00, 1179.29it/s, env_episode=1728, env_step=870000, gradient_step=13669, len=250, n/ep=16, n/st=10000, rew=196.12][AEpoch #87: 10001it [00:08, 1179.37it/s, env_episode=1728, env_step=870000, gradient_step=13669, len=250, n/ep=16, n/st=10000, rew=196.12]                           
+
+Epoch #88:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #88: 100%|##########| 10000/10000 [00:08<00:00, 1174.56it/s][A
+Epoch #88: 100%|##########| 10000/10000 [00:08<00:00, 1174.56it/s, env_episode=1760, env_step=880000, gradient_step=13826, len=312, n/ep=32, n/st=10000, rew=239.98][AEpoch #88: 10001it [00:08, 1174.64it/s, env_episode=1760, env_step=880000, gradient_step=13826, len=312, n/ep=32, n/st=10000, rew=239.98]                           
+
+Epoch #89:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #89: 100%|##########| 10000/10000 [00:08<00:00, 1170.17it/s][A
+Epoch #89: 100%|##########| 10000/10000 [00:08<00:00, 1170.17it/s, env_episode=1776, env_step=890000, gradient_step=13983, len=500, n/ep=16, n/st=10000, rew=161.44][AEpoch #89: 10001it [00:08, 1170.25it/s, env_episode=1776, env_step=890000, gradient_step=13983, len=500, n/ep=16, n/st=10000, rew=161.44]                           
+
+Epoch #90:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #90: 100%|##########| 10000/10000 [00:08<00:00, 1209.81it/s][A
+Epoch #90: 100%|##########| 10000/10000 [00:08<00:00, 1209.81it/s, env_episode=1792, env_step=900000, gradient_step=14140, len=375, n/ep=16, n/st=10000, rew=252.76][AEpoch #90: 10001it [00:08, 1209.89it/s, env_episode=1792, env_step=900000, gradient_step=14140, len=375, n/ep=16, n/st=10000, rew=252.76]                           
+
+Epoch #91:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #91: 100%|##########| 10000/10000 [00:09<00:00, 1081.70it/s][A
+Epoch #91: 100%|##########| 10000/10000 [00:09<00:00, 1081.70it/s, env_episode=1808, env_step=910000, gradient_step=14297, len=250, n/ep=16, n/st=10000, rew=216.03][AEpoch #91: 10001it [00:09, 1081.69it/s, env_episode=1808, env_step=910000, gradient_step=14297, len=250, n/ep=16, n/st=10000, rew=216.03]                           
+
+Epoch #92:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #92: 100%|##########| 10000/10000 [00:08<00:00, 1207.01it/s][A
+Epoch #92: 100%|##########| 10000/10000 [00:08<00:00, 1207.01it/s, env_episode=1840, env_step=920000, gradient_step=14454, len=312, n/ep=32, n/st=10000, rew=229.80][AEpoch #92: 10001it [00:08, 1207.10it/s, env_episode=1840, env_step=920000, gradient_step=14454, len=312, n/ep=32, n/st=10000, rew=229.80]                           
+
+Epoch #93:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #93: 100%|##########| 10000/10000 [00:08<00:00, 1209.41it/s][A
+Epoch #93: 100%|##########| 10000/10000 [00:08<00:00, 1209.41it/s, env_episode=1856, env_step=930000, gradient_step=14611, len=500, n/ep=16, n/st=10000, rew=215.36][AEpoch #93: 10001it [00:08, 1209.48it/s, env_episode=1856, env_step=930000, gradient_step=14611, len=500, n/ep=16, n/st=10000, rew=215.36]                           
+
+Epoch #94:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #94: 100%|##########| 10000/10000 [00:08<00:00, 1152.17it/s][A
+Epoch #94: 100%|##########| 10000/10000 [00:08<00:00, 1152.17it/s, env_episode=1872, env_step=940000, gradient_step=14768, len=375, n/ep=16, n/st=10000, rew=174.91][AEpoch #94: 10001it [00:08, 1152.25it/s, env_episode=1872, env_step=940000, gradient_step=14768, len=375, n/ep=16, n/st=10000, rew=174.91]                           
+
+Epoch #95:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #95: 100%|##########| 10000/10000 [00:08<00:00, 1139.50it/s][A
+Epoch #95: 100%|##########| 10000/10000 [00:08<00:00, 1139.50it/s, env_episode=1888, env_step=950000, gradient_step=14925, len=250, n/ep=16, n/st=10000, rew=203.43][AEpoch #95: 10001it [00:08, 1139.58it/s, env_episode=1888, env_step=950000, gradient_step=14925, len=250, n/ep=16, n/st=10000, rew=203.43]                           
+
+Epoch #96:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #96: 100%|##########| 10000/10000 [00:08<00:00, 1150.88it/s][A
+Epoch #96: 100%|##########| 10000/10000 [00:08<00:00, 1150.88it/s, env_episode=1920, env_step=960000, gradient_step=15082, len=312, n/ep=32, n/st=10000, rew=201.35][AEpoch #96: 10001it [00:08, 1150.94it/s, env_episode=1920, env_step=960000, gradient_step=15082, len=312, n/ep=32, n/st=10000, rew=201.35]                           
+
+Epoch #97:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #97: 100%|##########| 10000/10000 [00:08<00:00, 1135.56it/s][A
+Epoch #97: 100%|##########| 10000/10000 [00:08<00:00, 1135.56it/s, env_episode=1936, env_step=970000, gradient_step=15239, len=500, n/ep=16, n/st=10000, rew=219.78][AEpoch #97: 10001it [00:08, 1135.63it/s, env_episode=1936, env_step=970000, gradient_step=15239, len=500, n/ep=16, n/st=10000, rew=219.78]                           
+
+Epoch #98:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #98: 100%|##########| 10000/10000 [00:09<00:00, 1030.68it/s][A
+Epoch #98: 100%|##########| 10000/10000 [00:09<00:00, 1030.68it/s, env_episode=1952, env_step=980000, gradient_step=15396, len=375, n/ep=16, n/st=10000, rew=194.10][AEpoch #98: 10001it [00:09, 1030.69it/s, env_episode=1952, env_step=980000, gradient_step=15396, len=375, n/ep=16, n/st=10000, rew=194.10]                           
+
+Epoch #99:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #99: 100%|##########| 10000/10000 [00:08<00:00, 1179.86it/s][A
+Epoch #99: 100%|##########| 10000/10000 [00:08<00:00, 1179.86it/s, env_episode=1968, env_step=990000, gradient_step=15553, len=250, n/ep=16, n/st=10000, rew=255.20][AEpoch #99: 10001it [00:08, 1179.93it/s, env_episode=1968, env_step=990000, gradient_step=15553, len=250, n/ep=16, n/st=10000, rew=255.20]                           
+
+Epoch #100:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #100: 100%|##########| 10000/10000 [00:08<00:00, 1217.33it/s][A
+Epoch #100: 100%|##########| 10000/10000 [00:08<00:00, 1217.33it/s, env_episode=2000, env_step=1000000, gradient_step=15710, len=312, n/ep=32, n/st=10000, rew=213.01][AEpoch #100: 10001it [00:08, 1217.40it/s, env_episode=2000, env_step=1000000, gradient_step=15710, len=312, n/ep=32, n/st=10000, rew=213.01]                           
+
+Epoch #101:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #101: 100%|##########| 10000/10000 [00:07<00:00, 1258.39it/s][A
+Epoch #101: 100%|##########| 10000/10000 [00:07<00:00, 1258.39it/s, env_episode=2016, env_step=1010000, gradient_step=15867, len=500, n/ep=16, n/st=10000, rew=229.99][AEpoch #101: 10001it [00:07, 1258.48it/s, env_episode=2016, env_step=1010000, gradient_step=15867, len=500, n/ep=16, n/st=10000, rew=229.99]                           
+
+Epoch #102:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #102: 100%|##########| 10000/10000 [00:08<00:00, 1210.34it/s][A
+Epoch #102: 100%|##########| 10000/10000 [00:08<00:00, 1210.34it/s, env_episode=2032, env_step=1020000, gradient_step=16024, len=375, n/ep=16, n/st=10000, rew=264.22][AEpoch #102: 10001it [00:08, 1210.40it/s, env_episode=2032, env_step=1020000, gradient_step=16024, len=375, n/ep=16, n/st=10000, rew=264.22]                           
+
+Epoch #103:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #103: 100%|##########| 10000/10000 [00:09<00:00, 1058.61it/s][A
+Epoch #103: 100%|##########| 10000/10000 [00:09<00:00, 1058.61it/s, env_episode=2048, env_step=1030000, gradient_step=16181, len=250, n/ep=16, n/st=10000, rew=238.32][AEpoch #103: 10001it [00:09, 1058.67it/s, env_episode=2048, env_step=1030000, gradient_step=16181, len=250, n/ep=16, n/st=10000, rew=238.32]                           
+
+Epoch #104:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #104: 100%|##########| 10000/10000 [00:08<00:00, 1207.84it/s][A
+Epoch #104: 100%|##########| 10000/10000 [00:08<00:00, 1207.84it/s, env_episode=2080, env_step=1040000, gradient_step=16338, len=312, n/ep=32, n/st=10000, rew=203.07][AEpoch #104: 10001it [00:08, 1207.92it/s, env_episode=2080, env_step=1040000, gradient_step=16338, len=312, n/ep=32, n/st=10000, rew=203.07]                           
+
+Epoch #105:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #105: 100%|##########| 10000/10000 [00:08<00:00, 1166.03it/s][A
+Epoch #105: 100%|##########| 10000/10000 [00:08<00:00, 1166.03it/s, env_episode=2096, env_step=1050000, gradient_step=16495, len=500, n/ep=16, n/st=10000, rew=174.63][AEpoch #105: 10001it [00:08, 1165.96it/s, env_episode=2096, env_step=1050000, gradient_step=16495, len=500, n/ep=16, n/st=10000, rew=174.63]                           
+
+Epoch #106:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #106: 100%|##########| 10000/10000 [00:08<00:00, 1168.03it/s][A
+Epoch #106: 100%|##########| 10000/10000 [00:08<00:00, 1168.03it/s, env_episode=2112, env_step=1060000, gradient_step=16652, len=375, n/ep=16, n/st=10000, rew=241.71][AEpoch #106: 10001it [00:08, 1168.11it/s, env_episode=2112, env_step=1060000, gradient_step=16652, len=375, n/ep=16, n/st=10000, rew=241.71]                           
+
+Epoch #107:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #107: 100%|##########| 10000/10000 [00:08<00:00, 1168.60it/s][A
+Epoch #107: 100%|##########| 10000/10000 [00:08<00:00, 1168.60it/s, env_episode=2128, env_step=1070000, gradient_step=16809, len=250, n/ep=16, n/st=10000, rew=230.75][AEpoch #107: 10001it [00:08, 1168.67it/s, env_episode=2128, env_step=1070000, gradient_step=16809, len=250, n/ep=16, n/st=10000, rew=230.75]                           
+
+Epoch #108:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #108: 100%|##########| 10000/10000 [00:08<00:00, 1136.71it/s][A
+Epoch #108: 100%|##########| 10000/10000 [00:08<00:00, 1136.71it/s, env_episode=2160, env_step=1080000, gradient_step=16966, len=312, n/ep=32, n/st=10000, rew=187.54][AEpoch #108: 10001it [00:08, 1136.77it/s, env_episode=2160, env_step=1080000, gradient_step=16966, len=312, n/ep=32, n/st=10000, rew=187.54]                           
+
+Epoch #109:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #109: 100%|##########| 10000/10000 [00:08<00:00, 1178.78it/s][A
+Epoch #109: 100%|##########| 10000/10000 [00:08<00:00, 1178.78it/s, env_episode=2176, env_step=1090000, gradient_step=17123, len=500, n/ep=16, n/st=10000, rew=203.09][AEpoch #109: 10001it [00:08, 1178.86it/s, env_episode=2176, env_step=1090000, gradient_step=17123, len=500, n/ep=16, n/st=10000, rew=203.09]                           
+
+Epoch #110:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #110: 100%|##########| 10000/10000 [00:08<00:00, 1236.26it/s][A
+Epoch #110: 100%|##########| 10000/10000 [00:08<00:00, 1236.26it/s, env_episode=2192, env_step=1100000, gradient_step=17280, len=375, n/ep=16, n/st=10000, rew=248.20][AEpoch #110: 10001it [00:08, 1236.34it/s, env_episode=2192, env_step=1100000, gradient_step=17280, len=375, n/ep=16, n/st=10000, rew=248.20]                           
+
+Epoch #111:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #111: 100%|##########| 10000/10000 [00:08<00:00, 1130.69it/s][A
+Epoch #111: 100%|##########| 10000/10000 [00:08<00:00, 1130.69it/s, env_episode=2208, env_step=1110000, gradient_step=17437, len=250, n/ep=16, n/st=10000, rew=212.63][AEpoch #111: 10001it [00:08, 1130.75it/s, env_episode=2208, env_step=1110000, gradient_step=17437, len=250, n/ep=16, n/st=10000, rew=212.63]                           
+
+Epoch #112:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #112: 100%|##########| 10000/10000 [00:10<00:00, 943.21it/s][A
+Epoch #112: 100%|##########| 10000/10000 [00:10<00:00, 943.21it/s, env_episode=2240, env_step=1120000, gradient_step=17594, len=312, n/ep=32, n/st=10000, rew=208.65][AEpoch #112: 10001it [00:10, 943.22it/s, env_episode=2240, env_step=1120000, gradient_step=17594, len=312, n/ep=32, n/st=10000, rew=208.65]                           
+
+Epoch #113:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #113: 100%|##########| 10000/10000 [00:08<00:00, 1149.50it/s][A
+Epoch #113: 100%|##########| 10000/10000 [00:08<00:00, 1149.50it/s, env_episode=2256, env_step=1130000, gradient_step=17751, len=500, n/ep=16, n/st=10000, rew=251.00][AEpoch #113: 10001it [00:08, 1149.57it/s, env_episode=2256, env_step=1130000, gradient_step=17751, len=500, n/ep=16, n/st=10000, rew=251.00]                           
+
+Epoch #114:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #114: 100%|##########| 10000/10000 [00:08<00:00, 1162.48it/s][A
+Epoch #114: 100%|##########| 10000/10000 [00:08<00:00, 1162.48it/s, env_episode=2272, env_step=1140000, gradient_step=17908, len=375, n/ep=16, n/st=10000, rew=235.77][AEpoch #114: 10001it [00:08, 1162.54it/s, env_episode=2272, env_step=1140000, gradient_step=17908, len=375, n/ep=16, n/st=10000, rew=235.77]                           
+
+Epoch #115:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #115: 100%|##########| 10000/10000 [00:08<00:00, 1134.30it/s][A
+Epoch #115: 100%|##########| 10000/10000 [00:08<00:00, 1134.30it/s, env_episode=2288, env_step=1150000, gradient_step=18065, len=250, n/ep=16, n/st=10000, rew=227.18][AEpoch #115: 10001it [00:08, 1134.38it/s, env_episode=2288, env_step=1150000, gradient_step=18065, len=250, n/ep=16, n/st=10000, rew=227.18]                           
+
+Epoch #116:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #116: 100%|##########| 10000/10000 [00:08<00:00, 1155.82it/s][A
+Epoch #116: 100%|##########| 10000/10000 [00:08<00:00, 1155.82it/s, env_episode=2320, env_step=1160000, gradient_step=18222, len=312, n/ep=32, n/st=10000, rew=238.45][AEpoch #116: 10001it [00:08, 1155.89it/s, env_episode=2320, env_step=1160000, gradient_step=18222, len=312, n/ep=32, n/st=10000, rew=238.45]                           
+
+Epoch #117:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #117: 100%|##########| 10000/10000 [00:08<00:00, 1132.08it/s][A
+Epoch #117: 100%|##########| 10000/10000 [00:08<00:00, 1132.08it/s, env_episode=2336, env_step=1170000, gradient_step=18379, len=500, n/ep=16, n/st=10000, rew=189.57][AEpoch #117: 10001it [00:08, 1132.14it/s, env_episode=2336, env_step=1170000, gradient_step=18379, len=500, n/ep=16, n/st=10000, rew=189.57]                           
+
+Epoch #118:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #118: 100%|##########| 10000/10000 [00:09<00:00, 1109.13it/s][A
+Epoch #118: 100%|##########| 10000/10000 [00:09<00:00, 1109.13it/s, env_episode=2352, env_step=1180000, gradient_step=18536, len=375, n/ep=16, n/st=10000, rew=239.37][AEpoch #118: 10001it [00:09, 1109.20it/s, env_episode=2352, env_step=1180000, gradient_step=18536, len=375, n/ep=16, n/st=10000, rew=239.37]                           
+
+Epoch #119:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #119: 100%|##########| 10000/10000 [00:10<00:00, 967.55it/s][A
+Epoch #119: 100%|##########| 10000/10000 [00:10<00:00, 967.55it/s, env_episode=2368, env_step=1190000, gradient_step=18693, len=250, n/ep=16, n/st=10000, rew=188.03][AEpoch #119: 10001it [00:10, 967.56it/s, env_episode=2368, env_step=1190000, gradient_step=18693, len=250, n/ep=16, n/st=10000, rew=188.03]                           
+
+Epoch #120:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #120: 100%|##########| 10000/10000 [00:08<00:00, 1146.74it/s][A
+Epoch #120: 100%|##########| 10000/10000 [00:08<00:00, 1146.74it/s, env_episode=2400, env_step=1200000, gradient_step=18850, len=312, n/ep=32, n/st=10000, rew=233.38][AEpoch #120: 10001it [00:08, 1146.80it/s, env_episode=2400, env_step=1200000, gradient_step=18850, len=312, n/ep=32, n/st=10000, rew=233.38]                           
+
+Epoch #121:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #121: 100%|##########| 10000/10000 [00:08<00:00, 1128.49it/s][A
+Epoch #121: 100%|##########| 10000/10000 [00:08<00:00, 1128.49it/s, env_episode=2416, env_step=1210000, gradient_step=19007, len=500, n/ep=16, n/st=10000, rew=146.32][AEpoch #121: 10001it [00:08, 1128.57it/s, env_episode=2416, env_step=1210000, gradient_step=19007, len=500, n/ep=16, n/st=10000, rew=146.32]                           
+
+Epoch #122:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #122: 100%|##########| 10000/10000 [00:08<00:00, 1232.74it/s][A
+Epoch #122: 100%|##########| 10000/10000 [00:08<00:00, 1232.74it/s, env_episode=2432, env_step=1220000, gradient_step=19164, len=375, n/ep=16, n/st=10000, rew=251.59][AEpoch #122: 10001it [00:08, 1232.82it/s, env_episode=2432, env_step=1220000, gradient_step=19164, len=375, n/ep=16, n/st=10000, rew=251.59]                           
+
+Epoch #123:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #123: 100%|##########| 10000/10000 [00:08<00:00, 1202.43it/s][A
+Epoch #123: 100%|##########| 10000/10000 [00:08<00:00, 1202.43it/s, env_episode=2448, env_step=1230000, gradient_step=19321, len=250, n/ep=16, n/st=10000, rew=213.67][AEpoch #123: 10001it [00:08, 1202.49it/s, env_episode=2448, env_step=1230000, gradient_step=19321, len=250, n/ep=16, n/st=10000, rew=213.67]                           
+
+Epoch #124:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #124: 100%|##########| 10000/10000 [00:08<00:00, 1215.34it/s][A
+Epoch #124: 100%|##########| 10000/10000 [00:08<00:00, 1215.34it/s, env_episode=2480, env_step=1240000, gradient_step=19478, len=312, n/ep=32, n/st=10000, rew=185.10][AEpoch #124: 10001it [00:08, 1215.42it/s, env_episode=2480, env_step=1240000, gradient_step=19478, len=312, n/ep=32, n/st=10000, rew=185.10]                           
+
+Epoch #125:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #125: 100%|##########| 10000/10000 [00:08<00:00, 1153.59it/s][A
+Epoch #125: 100%|##########| 10000/10000 [00:08<00:00, 1153.59it/s, env_episode=2496, env_step=1250000, gradient_step=19635, len=500, n/ep=16, n/st=10000, rew=227.08][AEpoch #125: 10001it [00:08, 1153.67it/s, env_episode=2496, env_step=1250000, gradient_step=19635, len=500, n/ep=16, n/st=10000, rew=227.08]                           
+
+Epoch #126:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #126: 100%|##########| 10000/10000 [00:08<00:00, 1115.95it/s][A
+Epoch #126: 100%|##########| 10000/10000 [00:08<00:00, 1115.95it/s, env_episode=2512, env_step=1260000, gradient_step=19792, len=375, n/ep=16, n/st=10000, rew=255.19][AEpoch #126: 10001it [00:08, 1115.90it/s, env_episode=2512, env_step=1260000, gradient_step=19792, len=375, n/ep=16, n/st=10000, rew=255.19]                           
+
+Epoch #127:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #127: 100%|##########| 10000/10000 [00:08<00:00, 1137.82it/s][A
+Epoch #127: 100%|##########| 10000/10000 [00:08<00:00, 1137.82it/s, env_episode=2528, env_step=1270000, gradient_step=19949, len=250, n/ep=16, n/st=10000, rew=236.73][AEpoch #127: 10001it [00:08, 1137.90it/s, env_episode=2528, env_step=1270000, gradient_step=19949, len=250, n/ep=16, n/st=10000, rew=236.73]                           
+
+Epoch #128:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #128: 100%|##########| 10000/10000 [00:08<00:00, 1200.44it/s][A
+Epoch #128: 100%|##########| 10000/10000 [00:08<00:00, 1200.44it/s, env_episode=2560, env_step=1280000, gradient_step=20106, len=312, n/ep=32, n/st=10000, rew=227.12][AEpoch #128: 10001it [00:08, 1200.52it/s, env_episode=2560, env_step=1280000, gradient_step=20106, len=312, n/ep=32, n/st=10000, rew=227.12]                           
+
+Epoch #129:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #129: 100%|##########| 10000/10000 [00:08<00:00, 1219.23it/s][A
+Epoch #129: 100%|##########| 10000/10000 [00:08<00:00, 1219.23it/s, env_episode=2576, env_step=1290000, gradient_step=20263, len=500, n/ep=16, n/st=10000, rew=228.95][AEpoch #129: 10001it [00:08, 1219.31it/s, env_episode=2576, env_step=1290000, gradient_step=20263, len=500, n/ep=16, n/st=10000, rew=228.95]                           
+
+Epoch #130:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #130: 100%|##########| 10000/10000 [00:08<00:00, 1197.92it/s][A
+Epoch #130: 100%|##########| 10000/10000 [00:08<00:00, 1197.92it/s, env_episode=2592, env_step=1300000, gradient_step=20420, len=375, n/ep=16, n/st=10000, rew=189.29][AEpoch #130: 10001it [00:08, 1197.99it/s, env_episode=2592, env_step=1300000, gradient_step=20420, len=375, n/ep=16, n/st=10000, rew=189.29]                           
+
+Epoch #131:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #131: 100%|##########| 10000/10000 [00:09<00:00, 1105.71it/s][A
+Epoch #131: 100%|##########| 10000/10000 [00:09<00:00, 1105.71it/s, env_episode=2608, env_step=1310000, gradient_step=20577, len=250, n/ep=16, n/st=10000, rew=263.32][AEpoch #131: 10001it [00:09, 1105.78it/s, env_episode=2608, env_step=1310000, gradient_step=20577, len=250, n/ep=16, n/st=10000, rew=263.32]                           
+
+Epoch #132:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #132: 100%|##########| 10000/10000 [00:08<00:00, 1149.57it/s][A
+Epoch #132: 100%|##########| 10000/10000 [00:08<00:00, 1149.57it/s, env_episode=2640, env_step=1320000, gradient_step=20734, len=312, n/ep=32, n/st=10000, rew=258.61][AEpoch #132: 10001it [00:08, 1149.65it/s, env_episode=2640, env_step=1320000, gradient_step=20734, len=312, n/ep=32, n/st=10000, rew=258.61]                           
+
+Epoch #133:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #133: 100%|##########| 10000/10000 [00:10<00:00, 971.02it/s][A
+Epoch #133: 100%|##########| 10000/10000 [00:10<00:00, 971.02it/s, env_episode=2656, env_step=1330000, gradient_step=20891, len=500, n/ep=16, n/st=10000, rew=196.96][AEpoch #133: 10001it [00:10, 971.03it/s, env_episode=2656, env_step=1330000, gradient_step=20891, len=500, n/ep=16, n/st=10000, rew=196.96]                           
+
+Epoch #134:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #134: 100%|##########| 10000/10000 [00:08<00:00, 1177.87it/s][A
+Epoch #134: 100%|##########| 10000/10000 [00:08<00:00, 1177.87it/s, env_episode=2672, env_step=1340000, gradient_step=21048, len=375, n/ep=16, n/st=10000, rew=270.40][AEpoch #134: 10001it [00:08, 1177.95it/s, env_episode=2672, env_step=1340000, gradient_step=21048, len=375, n/ep=16, n/st=10000, rew=270.40]                           
+
+Epoch #135:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #135: 100%|##########| 10000/10000 [00:08<00:00, 1193.33it/s][A
+Epoch #135: 100%|##########| 10000/10000 [00:08<00:00, 1193.33it/s, env_episode=2688, env_step=1350000, gradient_step=21205, len=250, n/ep=16, n/st=10000, rew=245.52][AEpoch #135: 10001it [00:08, 1193.42it/s, env_episode=2688, env_step=1350000, gradient_step=21205, len=250, n/ep=16, n/st=10000, rew=245.52]                           
+
+Epoch #136:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #136: 100%|##########| 10000/10000 [00:08<00:00, 1148.92it/s][A
+Epoch #136: 100%|##########| 10000/10000 [00:08<00:00, 1148.92it/s, env_episode=2720, env_step=1360000, gradient_step=21362, len=312, n/ep=32, n/st=10000, rew=236.70][AEpoch #136: 10001it [00:08, 1149.00it/s, env_episode=2720, env_step=1360000, gradient_step=21362, len=312, n/ep=32, n/st=10000, rew=236.70]                           
+
+Epoch #137:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #137: 100%|##########| 10000/10000 [00:08<00:00, 1187.42it/s][A
+Epoch #137: 100%|##########| 10000/10000 [00:08<00:00, 1187.42it/s, env_episode=2736, env_step=1370000, gradient_step=21519, len=500, n/ep=16, n/st=10000, rew=207.79][AEpoch #137: 10001it [00:08, 1187.50it/s, env_episode=2736, env_step=1370000, gradient_step=21519, len=500, n/ep=16, n/st=10000, rew=207.79]                           
+
+Epoch #138:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #138: 100%|##########| 10000/10000 [00:08<00:00, 1199.33it/s][A
+Epoch #138: 100%|##########| 10000/10000 [00:08<00:00, 1199.33it/s, env_episode=2752, env_step=1380000, gradient_step=21676, len=375, n/ep=16, n/st=10000, rew=253.84][AEpoch #138: 10001it [00:08, 1199.41it/s, env_episode=2752, env_step=1380000, gradient_step=21676, len=375, n/ep=16, n/st=10000, rew=253.84]                           
+
+Epoch #139:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #139: 100%|##########| 10000/10000 [00:08<00:00, 1218.81it/s][A
+Epoch #139: 100%|##########| 10000/10000 [00:08<00:00, 1218.81it/s, env_episode=2768, env_step=1390000, gradient_step=21833, len=250, n/ep=16, n/st=10000, rew=226.03][AEpoch #139: 10001it [00:08, 1218.88it/s, env_episode=2768, env_step=1390000, gradient_step=21833, len=250, n/ep=16, n/st=10000, rew=226.03]                           
+
+Epoch #140:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #140: 100%|##########| 10000/10000 [00:08<00:00, 1131.23it/s][A
+Epoch #140: 100%|##########| 10000/10000 [00:08<00:00, 1131.23it/s, env_episode=2800, env_step=1400000, gradient_step=21990, len=312, n/ep=32, n/st=10000, rew=203.86][AEpoch #140: 10001it [00:08, 1131.22it/s, env_episode=2800, env_step=1400000, gradient_step=21990, len=312, n/ep=32, n/st=10000, rew=203.86]                           
+
+Epoch #141:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #141: 100%|##########| 10000/10000 [00:08<00:00, 1154.99it/s][A
+Epoch #141: 100%|##########| 10000/10000 [00:08<00:00, 1154.99it/s, env_episode=2816, env_step=1410000, gradient_step=22147, len=500, n/ep=16, n/st=10000, rew=246.12][AEpoch #141: 10001it [00:08, 1155.06it/s, env_episode=2816, env_step=1410000, gradient_step=22147, len=500, n/ep=16, n/st=10000, rew=246.12]                           
+
+Epoch #142:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #142: 100%|##########| 10000/10000 [00:08<00:00, 1134.23it/s][A
+Epoch #142: 100%|##########| 10000/10000 [00:08<00:00, 1134.23it/s, env_episode=2832, env_step=1420000, gradient_step=22304, len=375, n/ep=16, n/st=10000, rew=222.90][AEpoch #142: 10001it [00:08, 1134.29it/s, env_episode=2832, env_step=1420000, gradient_step=22304, len=375, n/ep=16, n/st=10000, rew=222.90]                           
+
+Epoch #143:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #143: 100%|##########| 10000/10000 [00:08<00:00, 1175.51it/s][A
+Epoch #143: 100%|##########| 10000/10000 [00:08<00:00, 1175.51it/s, env_episode=2848, env_step=1430000, gradient_step=22461, len=250, n/ep=16, n/st=10000, rew=181.83][AEpoch #143: 10001it [00:08, 1175.58it/s, env_episode=2848, env_step=1430000, gradient_step=22461, len=250, n/ep=16, n/st=10000, rew=181.83]                           
+
+Epoch #144:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #144: 100%|##########| 10000/10000 [00:08<00:00, 1118.47it/s][A
+Epoch #144: 100%|##########| 10000/10000 [00:08<00:00, 1118.47it/s, env_episode=2880, env_step=1440000, gradient_step=22618, len=312, n/ep=32, n/st=10000, rew=226.06][AEpoch #144: 10001it [00:08, 1118.54it/s, env_episode=2880, env_step=1440000, gradient_step=22618, len=312, n/ep=32, n/st=10000, rew=226.06]                           
+
+Epoch #145:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #145: 100%|##########| 10000/10000 [00:08<00:00, 1148.45it/s][A
+Epoch #145: 100%|##########| 10000/10000 [00:08<00:00, 1148.45it/s, env_episode=2896, env_step=1450000, gradient_step=22775, len=500, n/ep=16, n/st=10000, rew=193.78][AEpoch #145: 10001it [00:08, 1148.51it/s, env_episode=2896, env_step=1450000, gradient_step=22775, len=500, n/ep=16, n/st=10000, rew=193.78]                           
+
+Epoch #146:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #146: 100%|##########| 10000/10000 [00:08<00:00, 1218.87it/s][A
+Epoch #146: 100%|##########| 10000/10000 [00:08<00:00, 1218.87it/s, env_episode=2912, env_step=1460000, gradient_step=22932, len=375, n/ep=16, n/st=10000, rew=233.23][AEpoch #146: 10001it [00:08, 1218.94it/s, env_episode=2912, env_step=1460000, gradient_step=22932, len=375, n/ep=16, n/st=10000, rew=233.23]                           
+
+Epoch #147:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #147: 100%|##########| 10000/10000 [00:08<00:00, 1159.39it/s][A
+Epoch #147: 100%|##########| 10000/10000 [00:08<00:00, 1159.39it/s, env_episode=2928, env_step=1470000, gradient_step=23089, len=250, n/ep=16, n/st=10000, rew=241.85][AEpoch #147: 10001it [00:08, 1159.38it/s, env_episode=2928, env_step=1470000, gradient_step=23089, len=250, n/ep=16, n/st=10000, rew=241.85]                           
+
+Epoch #148:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #148: 100%|##########| 10000/10000 [00:08<00:00, 1158.49it/s][A
+Epoch #148: 100%|##########| 10000/10000 [00:08<00:00, 1158.49it/s, env_episode=2960, env_step=1480000, gradient_step=23246, len=312, n/ep=32, n/st=10000, rew=225.95][AEpoch #148: 10001it [00:08, 1158.55it/s, env_episode=2960, env_step=1480000, gradient_step=23246, len=312, n/ep=32, n/st=10000, rew=225.95]                           
+
+Epoch #149:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #149: 100%|##########| 10000/10000 [00:08<00:00, 1206.07it/s][A
+Epoch #149: 100%|##########| 10000/10000 [00:08<00:00, 1206.07it/s, env_episode=2976, env_step=1490000, gradient_step=23403, len=500, n/ep=16, n/st=10000, rew=226.31][AEpoch #149: 10001it [00:08, 1206.14it/s, env_episode=2976, env_step=1490000, gradient_step=23403, len=500, n/ep=16, n/st=10000, rew=226.31]                           
+
+Epoch #150:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #150: 100%|##########| 10000/10000 [00:08<00:00, 1165.35it/s][A
+Epoch #150: 100%|##########| 10000/10000 [00:08<00:00, 1165.35it/s, env_episode=2992, env_step=1500000, gradient_step=23560, len=375, n/ep=16, n/st=10000, rew=256.12][AEpoch #150: 10001it [00:08, 1165.44it/s, env_episode=2992, env_step=1500000, gradient_step=23560, len=375, n/ep=16, n/st=10000, rew=256.12]                           
+
+Epoch #151:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #151: 100%|##########| 10000/10000 [00:09<00:00, 1054.89it/s][A
+Epoch #151: 100%|##########| 10000/10000 [00:09<00:00, 1054.89it/s, env_episode=3008, env_step=1510000, gradient_step=23717, len=250, n/ep=16, n/st=10000, rew=241.42][AEpoch #151: 10001it [00:09, 1054.95it/s, env_episode=3008, env_step=1510000, gradient_step=23717, len=250, n/ep=16, n/st=10000, rew=241.42]                           
+
+Epoch #152:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #152: 100%|##########| 10000/10000 [00:08<00:00, 1201.72it/s][A
+Epoch #152: 100%|##########| 10000/10000 [00:08<00:00, 1201.72it/s, env_episode=3040, env_step=1520000, gradient_step=23874, len=312, n/ep=32, n/st=10000, rew=229.62][AEpoch #152: 10001it [00:08, 1201.80it/s, env_episode=3040, env_step=1520000, gradient_step=23874, len=312, n/ep=32, n/st=10000, rew=229.62]                           
+
+Epoch #153:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #153: 100%|##########| 10000/10000 [00:08<00:00, 1229.95it/s][A
+Epoch #153: 100%|##########| 10000/10000 [00:08<00:00, 1229.95it/s, env_episode=3056, env_step=1530000, gradient_step=24031, len=500, n/ep=16, n/st=10000, rew=205.57][AEpoch #153: 10001it [00:08, 1230.03it/s, env_episode=3056, env_step=1530000, gradient_step=24031, len=500, n/ep=16, n/st=10000, rew=205.57]                           
+
+Epoch #154:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #154: 100%|##########| 10000/10000 [00:09<00:00, 1092.92it/s][A
+Epoch #154: 100%|##########| 10000/10000 [00:09<00:00, 1092.92it/s, env_episode=3072, env_step=1540000, gradient_step=24188, len=375, n/ep=16, n/st=10000, rew=243.61][AEpoch #154: 10001it [00:09, 1092.89it/s, env_episode=3072, env_step=1540000, gradient_step=24188, len=375, n/ep=16, n/st=10000, rew=243.61]                           
+
+Epoch #155:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #155: 100%|##########| 10000/10000 [00:08<00:00, 1220.44it/s][A
+Epoch #155: 100%|##########| 10000/10000 [00:08<00:00, 1220.44it/s, env_episode=3088, env_step=1550000, gradient_step=24345, len=250, n/ep=16, n/st=10000, rew=241.32][AEpoch #155: 10001it [00:08, 1220.51it/s, env_episode=3088, env_step=1550000, gradient_step=24345, len=250, n/ep=16, n/st=10000, rew=241.32]                           
+
+Epoch #156:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #156: 100%|##########| 10000/10000 [00:08<00:00, 1209.63it/s][A
+Epoch #156: 100%|##########| 10000/10000 [00:08<00:00, 1209.63it/s, env_episode=3120, env_step=1560000, gradient_step=24502, len=312, n/ep=32, n/st=10000, rew=268.48][AEpoch #156: 10001it [00:08, 1209.72it/s, env_episode=3120, env_step=1560000, gradient_step=24502, len=312, n/ep=32, n/st=10000, rew=268.48]                           
+
+Epoch #157:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #157: 100%|##########| 10000/10000 [00:09<00:00, 1103.36it/s][A
+Epoch #157: 100%|##########| 10000/10000 [00:09<00:00, 1103.36it/s, env_episode=3136, env_step=1570000, gradient_step=24659, len=500, n/ep=16, n/st=10000, rew=203.07][AEpoch #157: 10001it [00:09, 1103.42it/s, env_episode=3136, env_step=1570000, gradient_step=24659, len=500, n/ep=16, n/st=10000, rew=203.07]                           
+
+Epoch #158:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #158: 100%|##########| 10000/10000 [00:09<00:00, 1103.76it/s][A
+Epoch #158: 100%|##########| 10000/10000 [00:09<00:00, 1103.76it/s, env_episode=3152, env_step=1580000, gradient_step=24816, len=375, n/ep=16, n/st=10000, rew=258.95][AEpoch #158: 10001it [00:09, 1103.83it/s, env_episode=3152, env_step=1580000, gradient_step=24816, len=375, n/ep=16, n/st=10000, rew=258.95]                           
+
+Epoch #159:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #159: 100%|##########| 10000/10000 [00:08<00:00, 1165.13it/s][A
+Epoch #159: 100%|##########| 10000/10000 [00:08<00:00, 1165.13it/s, env_episode=3168, env_step=1590000, gradient_step=24973, len=250, n/ep=16, n/st=10000, rew=269.08][AEpoch #159: 10001it [00:08, 1165.22it/s, env_episode=3168, env_step=1590000, gradient_step=24973, len=250, n/ep=16, n/st=10000, rew=269.08]                           
+
+Epoch #160:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #160: 100%|##########| 10000/10000 [00:09<00:00, 1092.22it/s][A
+Epoch #160: 100%|##########| 10000/10000 [00:09<00:00, 1092.22it/s, env_episode=3200, env_step=1600000, gradient_step=25130, len=312, n/ep=32, n/st=10000, rew=267.84][AEpoch #160: 10001it [00:09, 1092.28it/s, env_episode=3200, env_step=1600000, gradient_step=25130, len=312, n/ep=32, n/st=10000, rew=267.84]                           
+
+Epoch #161:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #161: 100%|##########| 10000/10000 [00:09<00:00, 1072.84it/s][A
+Epoch #161: 100%|##########| 10000/10000 [00:09<00:00, 1072.84it/s, env_episode=3216, env_step=1610000, gradient_step=25287, len=500, n/ep=16, n/st=10000, rew=227.02][AEpoch #161: 10001it [00:09, 1072.84it/s, env_episode=3216, env_step=1610000, gradient_step=25287, len=500, n/ep=16, n/st=10000, rew=227.02]                           
+
+Epoch #162:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #162: 100%|##########| 10000/10000 [00:08<00:00, 1166.01it/s][A
+Epoch #162: 100%|##########| 10000/10000 [00:08<00:00, 1166.01it/s, env_episode=3232, env_step=1620000, gradient_step=25444, len=375, n/ep=16, n/st=10000, rew=248.53][AEpoch #162: 10001it [00:08, 1166.09it/s, env_episode=3232, env_step=1620000, gradient_step=25444, len=375, n/ep=16, n/st=10000, rew=248.53]                           
+
+Epoch #163:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #163: 100%|##########| 10000/10000 [00:08<00:00, 1181.10it/s][A
+Epoch #163: 100%|##########| 10000/10000 [00:08<00:00, 1181.10it/s, env_episode=3248, env_step=1630000, gradient_step=25601, len=250, n/ep=16, n/st=10000, rew=233.95][AEpoch #163: 10001it [00:08, 1181.16it/s, env_episode=3248, env_step=1630000, gradient_step=25601, len=250, n/ep=16, n/st=10000, rew=233.95]                           
+
+Epoch #164:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #164: 100%|##########| 10000/10000 [00:08<00:00, 1140.05it/s][A
+Epoch #164: 100%|##########| 10000/10000 [00:08<00:00, 1140.05it/s, env_episode=3280, env_step=1640000, gradient_step=25758, len=312, n/ep=32, n/st=10000, rew=257.25][AEpoch #164: 10001it [00:08, 1140.13it/s, env_episode=3280, env_step=1640000, gradient_step=25758, len=312, n/ep=32, n/st=10000, rew=257.25]                           
+
+Epoch #165:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #165: 100%|##########| 10000/10000 [00:09<00:00, 1090.84it/s][A
+Epoch #165: 100%|##########| 10000/10000 [00:09<00:00, 1090.84it/s, env_episode=3296, env_step=1650000, gradient_step=25915, len=500, n/ep=16, n/st=10000, rew=250.58][AEpoch #165: 10001it [00:09, 1090.91it/s, env_episode=3296, env_step=1650000, gradient_step=25915, len=500, n/ep=16, n/st=10000, rew=250.58]                           
+
+Epoch #166:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #166: 100%|##########| 10000/10000 [00:08<00:00, 1164.77it/s][A
+Epoch #166: 100%|##########| 10000/10000 [00:08<00:00, 1164.77it/s, env_episode=3312, env_step=1660000, gradient_step=26072, len=375, n/ep=16, n/st=10000, rew=240.35][AEpoch #166: 10001it [00:08, 1164.84it/s, env_episode=3312, env_step=1660000, gradient_step=26072, len=375, n/ep=16, n/st=10000, rew=240.35]                           
+
+Epoch #167:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #167: 100%|##########| 10000/10000 [00:08<00:00, 1207.33it/s][A
+Epoch #167: 100%|##########| 10000/10000 [00:08<00:00, 1207.33it/s, env_episode=3328, env_step=1670000, gradient_step=26229, len=250, n/ep=16, n/st=10000, rew=287.56][AEpoch #167: 10001it [00:08, 1207.41it/s, env_episode=3328, env_step=1670000, gradient_step=26229, len=250, n/ep=16, n/st=10000, rew=287.56]                           
+
+Epoch #168:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #168: 100%|##########| 10000/10000 [00:09<00:00, 1076.25it/s][A
+Epoch #168: 100%|##########| 10000/10000 [00:09<00:00, 1076.25it/s, env_episode=3360, env_step=1680000, gradient_step=26386, len=312, n/ep=32, n/st=10000, rew=278.25][AEpoch #168: 10001it [00:09, 1076.25it/s, env_episode=3360, env_step=1680000, gradient_step=26386, len=312, n/ep=32, n/st=10000, rew=278.25]                           
+
+Epoch #169:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #169: 100%|##########| 10000/10000 [00:08<00:00, 1191.20it/s][A
+Epoch #169: 100%|##########| 10000/10000 [00:08<00:00, 1191.20it/s, env_episode=3376, env_step=1690000, gradient_step=26543, len=500, n/ep=16, n/st=10000, rew=218.76][AEpoch #169: 10001it [00:08, 1191.26it/s, env_episode=3376, env_step=1690000, gradient_step=26543, len=500, n/ep=16, n/st=10000, rew=218.76]                           
+
+Epoch #170:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #170: 100%|##########| 10000/10000 [00:08<00:00, 1191.09it/s][A
+Epoch #170: 100%|##########| 10000/10000 [00:08<00:00, 1191.09it/s, env_episode=3392, env_step=1700000, gradient_step=26700, len=375, n/ep=16, n/st=10000, rew=236.56][AEpoch #170: 10001it [00:08, 1191.17it/s, env_episode=3392, env_step=1700000, gradient_step=26700, len=375, n/ep=16, n/st=10000, rew=236.56]                           
+
+Epoch #171:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #171: 100%|##########| 10000/10000 [00:08<00:00, 1133.84it/s][A
+Epoch #171: 100%|##########| 10000/10000 [00:08<00:00, 1133.84it/s, env_episode=3408, env_step=1710000, gradient_step=26857, len=250, n/ep=16, n/st=10000, rew=245.09][AEpoch #171: 10001it [00:08, 1133.92it/s, env_episode=3408, env_step=1710000, gradient_step=26857, len=250, n/ep=16, n/st=10000, rew=245.09]                           
+
+Epoch #172:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #172: 100%|##########| 10000/10000 [00:08<00:00, 1134.57it/s][A
+Epoch #172: 100%|##########| 10000/10000 [00:08<00:00, 1134.57it/s, env_episode=3440, env_step=1720000, gradient_step=27014, len=312, n/ep=32, n/st=10000, rew=273.34][AEpoch #172: 10001it [00:08, 1134.63it/s, env_episode=3440, env_step=1720000, gradient_step=27014, len=312, n/ep=32, n/st=10000, rew=273.34]                           
+
+Epoch #173:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #173: 100%|##########| 10000/10000 [00:08<00:00, 1131.49it/s][A
+Epoch #173: 100%|##########| 10000/10000 [00:08<00:00, 1131.49it/s, env_episode=3456, env_step=1730000, gradient_step=27171, len=500, n/ep=16, n/st=10000, rew=245.03][AEpoch #173: 10001it [00:08, 1131.56it/s, env_episode=3456, env_step=1730000, gradient_step=27171, len=500, n/ep=16, n/st=10000, rew=245.03]                           
+
+Epoch #174:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #174: 100%|##########| 10000/10000 [00:08<00:00, 1131.30it/s][A
+Epoch #174: 100%|##########| 10000/10000 [00:08<00:00, 1131.30it/s, env_episode=3472, env_step=1740000, gradient_step=27328, len=375, n/ep=16, n/st=10000, rew=275.40][AEpoch #174: 10001it [00:08, 1131.37it/s, env_episode=3472, env_step=1740000, gradient_step=27328, len=375, n/ep=16, n/st=10000, rew=275.40]                           
+
+Epoch #175:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #175: 100%|##########| 10000/10000 [00:09<00:00, 1077.01it/s][A
+Epoch #175: 100%|##########| 10000/10000 [00:09<00:00, 1077.01it/s, env_episode=3488, env_step=1750000, gradient_step=27485, len=250, n/ep=16, n/st=10000, rew=227.16][AEpoch #175: 10001it [00:09, 1076.98it/s, env_episode=3488, env_step=1750000, gradient_step=27485, len=250, n/ep=16, n/st=10000, rew=227.16]                           
+
+Epoch #176:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #176: 100%|##########| 10000/10000 [00:08<00:00, 1189.05it/s][A
+Epoch #176: 100%|##########| 10000/10000 [00:08<00:00, 1189.05it/s, env_episode=3520, env_step=1760000, gradient_step=27642, len=312, n/ep=32, n/st=10000, rew=252.17][AEpoch #176: 10001it [00:08, 1189.13it/s, env_episode=3520, env_step=1760000, gradient_step=27642, len=312, n/ep=32, n/st=10000, rew=252.17]                           
+
+Epoch #177:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #177: 100%|##########| 10000/10000 [00:09<00:00, 1090.12it/s][A
+Epoch #177: 100%|##########| 10000/10000 [00:09<00:00, 1090.12it/s, env_episode=3536, env_step=1770000, gradient_step=27799, len=500, n/ep=16, n/st=10000, rew=284.16][AEpoch #177: 10001it [00:09, 1090.19it/s, env_episode=3536, env_step=1770000, gradient_step=27799, len=500, n/ep=16, n/st=10000, rew=284.16]                           
+
+Epoch #178:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #178: 100%|##########| 10000/10000 [00:08<00:00, 1113.07it/s][A
+Epoch #178: 100%|##########| 10000/10000 [00:08<00:00, 1113.07it/s, env_episode=3552, env_step=1780000, gradient_step=27956, len=375, n/ep=16, n/st=10000, rew=271.77][AEpoch #178: 10001it [00:08, 1113.13it/s, env_episode=3552, env_step=1780000, gradient_step=27956, len=375, n/ep=16, n/st=10000, rew=271.77]                           
+
+Epoch #179:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #179: 100%|##########| 10000/10000 [00:08<00:00, 1220.64it/s][A
+Epoch #179: 100%|##########| 10000/10000 [00:08<00:00, 1220.64it/s, env_episode=3568, env_step=1790000, gradient_step=28113, len=250, n/ep=16, n/st=10000, rew=292.13][AEpoch #179: 10001it [00:08, 1220.72it/s, env_episode=3568, env_step=1790000, gradient_step=28113, len=250, n/ep=16, n/st=10000, rew=292.13]                           
+
+Epoch #180:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #180: 100%|##########| 10000/10000 [00:08<00:00, 1245.20it/s][A
+Epoch #180: 100%|##########| 10000/10000 [00:08<00:00, 1245.20it/s, env_episode=3600, env_step=1800000, gradient_step=28270, len=312, n/ep=32, n/st=10000, rew=255.99][AEpoch #180: 10001it [00:08, 1245.28it/s, env_episode=3600, env_step=1800000, gradient_step=28270, len=312, n/ep=32, n/st=10000, rew=255.99]                           
+
+Epoch #181:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #181: 100%|##########| 10000/10000 [00:08<00:00, 1193.27it/s][A
+Epoch #181: 100%|##########| 10000/10000 [00:08<00:00, 1193.27it/s, env_episode=3616, env_step=1810000, gradient_step=28427, len=500, n/ep=16, n/st=10000, rew=230.98][AEpoch #181: 10001it [00:08, 1193.33it/s, env_episode=3616, env_step=1810000, gradient_step=28427, len=500, n/ep=16, n/st=10000, rew=230.98]                           
+
+Epoch #182:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #182: 100%|##########| 10000/10000 [00:09<00:00, 1073.67it/s][A
+Epoch #182: 100%|##########| 10000/10000 [00:09<00:00, 1073.67it/s, env_episode=3632, env_step=1820000, gradient_step=28584, len=375, n/ep=16, n/st=10000, rew=216.86][AEpoch #182: 10001it [00:09, 1073.67it/s, env_episode=3632, env_step=1820000, gradient_step=28584, len=375, n/ep=16, n/st=10000, rew=216.86]                           
+
+Epoch #183:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #183: 100%|##########| 10000/10000 [00:09<00:00, 1099.79it/s][A
+Epoch #183: 100%|##########| 10000/10000 [00:09<00:00, 1099.79it/s, env_episode=3648, env_step=1830000, gradient_step=28741, len=250, n/ep=16, n/st=10000, rew=294.17][AEpoch #183: 10001it [00:09, 1099.86it/s, env_episode=3648, env_step=1830000, gradient_step=28741, len=250, n/ep=16, n/st=10000, rew=294.17]                           
+
+Epoch #184:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #184: 100%|##########| 10000/10000 [00:09<00:00, 1095.40it/s][A
+Epoch #184: 100%|##########| 10000/10000 [00:09<00:00, 1095.40it/s, env_episode=3680, env_step=1840000, gradient_step=28898, len=312, n/ep=32, n/st=10000, rew=267.54][AEpoch #184: 10001it [00:09, 1095.45it/s, env_episode=3680, env_step=1840000, gradient_step=28898, len=312, n/ep=32, n/st=10000, rew=267.54]                           
+
+Epoch #185:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #185: 100%|##########| 10000/10000 [00:08<00:00, 1151.91it/s][A
+Epoch #185: 100%|##########| 10000/10000 [00:08<00:00, 1151.91it/s, env_episode=3696, env_step=1850000, gradient_step=29055, len=500, n/ep=16, n/st=10000, rew=255.13][AEpoch #185: 10001it [00:08, 1151.99it/s, env_episode=3696, env_step=1850000, gradient_step=29055, len=500, n/ep=16, n/st=10000, rew=255.13]                           
+
+Epoch #186:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #186: 100%|##########| 10000/10000 [00:08<00:00, 1118.93it/s][A
+Epoch #186: 100%|##########| 10000/10000 [00:08<00:00, 1118.93it/s, env_episode=3712, env_step=1860000, gradient_step=29212, len=375, n/ep=16, n/st=10000, rew=295.53][AEpoch #186: 10001it [00:08, 1119.01it/s, env_episode=3712, env_step=1860000, gradient_step=29212, len=375, n/ep=16, n/st=10000, rew=295.53]                           
+
+Epoch #187:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #187: 100%|##########| 10000/10000 [00:09<00:00, 1049.75it/s][A
+Epoch #187: 100%|##########| 10000/10000 [00:09<00:00, 1049.75it/s, env_episode=3728, env_step=1870000, gradient_step=29369, len=250, n/ep=16, n/st=10000, rew=280.84][AEpoch #187: 10001it [00:09, 1049.81it/s, env_episode=3728, env_step=1870000, gradient_step=29369, len=250, n/ep=16, n/st=10000, rew=280.84]                           
+
+Epoch #188:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #188: 100%|##########| 10000/10000 [00:09<00:00, 1066.99it/s][A
+Epoch #188: 100%|##########| 10000/10000 [00:09<00:00, 1066.99it/s, env_episode=3760, env_step=1880000, gradient_step=29526, len=312, n/ep=32, n/st=10000, rew=269.29][AEpoch #188: 10001it [00:09, 1067.05it/s, env_episode=3760, env_step=1880000, gradient_step=29526, len=312, n/ep=32, n/st=10000, rew=269.29]                           
+
+Epoch #189:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #189: 100%|##########| 10000/10000 [00:09<00:00, 1006.95it/s][A
+Epoch #189: 100%|##########| 10000/10000 [00:09<00:00, 1006.95it/s, env_episode=3776, env_step=1890000, gradient_step=29683, len=500, n/ep=16, n/st=10000, rew=284.03][AEpoch #189: 10001it [00:09, 1006.96it/s, env_episode=3776, env_step=1890000, gradient_step=29683, len=500, n/ep=16, n/st=10000, rew=284.03]                           
+
+Epoch #190:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #190: 100%|##########| 10000/10000 [00:09<00:00, 1102.23it/s][A
+Epoch #190: 100%|##########| 10000/10000 [00:09<00:00, 1102.23it/s, env_episode=3792, env_step=1900000, gradient_step=29840, len=375, n/ep=16, n/st=10000, rew=256.60][AEpoch #190: 10001it [00:09, 1102.30it/s, env_episode=3792, env_step=1900000, gradient_step=29840, len=375, n/ep=16, n/st=10000, rew=256.60]                           
+
+Epoch #191:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #191: 100%|##########| 10000/10000 [00:08<00:00, 1121.97it/s][A
+Epoch #191: 100%|##########| 10000/10000 [00:08<00:00, 1121.97it/s, env_episode=3808, env_step=1910000, gradient_step=29997, len=250, n/ep=16, n/st=10000, rew=224.90][AEpoch #191: 10001it [00:08, 1122.04it/s, env_episode=3808, env_step=1910000, gradient_step=29997, len=250, n/ep=16, n/st=10000, rew=224.90]                           
+
+Epoch #192:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #192: 100%|##########| 10000/10000 [00:09<00:00, 1025.27it/s][A
+Epoch #192: 100%|##########| 10000/10000 [00:09<00:00, 1025.27it/s, env_episode=3840, env_step=1920000, gradient_step=30154, len=312, n/ep=32, n/st=10000, rew=226.80][AEpoch #192: 10001it [00:09, 1025.34it/s, env_episode=3840, env_step=1920000, gradient_step=30154, len=312, n/ep=32, n/st=10000, rew=226.80]                           
+
+Epoch #193:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #193: 100%|##########| 10000/10000 [00:09<00:00, 1110.26it/s][A
+Epoch #193: 100%|##########| 10000/10000 [00:09<00:00, 1110.26it/s, env_episode=3856, env_step=1930000, gradient_step=30311, len=500, n/ep=16, n/st=10000, rew=221.77][AEpoch #193: 10001it [00:09, 1110.33it/s, env_episode=3856, env_step=1930000, gradient_step=30311, len=500, n/ep=16, n/st=10000, rew=221.77]                           
+
+Epoch #194:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #194: 100%|##########| 10000/10000 [00:08<00:00, 1142.75it/s][A
+Epoch #194: 100%|##########| 10000/10000 [00:08<00:00, 1142.75it/s, env_episode=3872, env_step=1940000, gradient_step=30468, len=375, n/ep=16, n/st=10000, rew=232.10][AEpoch #194: 10001it [00:08, 1142.82it/s, env_episode=3872, env_step=1940000, gradient_step=30468, len=375, n/ep=16, n/st=10000, rew=232.10]                           
+
+Epoch #195:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #195: 100%|##########| 10000/10000 [00:08<00:00, 1138.46it/s][A
+Epoch #195: 100%|##########| 10000/10000 [00:08<00:00, 1138.46it/s, env_episode=3888, env_step=1950000, gradient_step=30625, len=250, n/ep=16, n/st=10000, rew=279.87][AEpoch #195: 10001it [00:08, 1138.54it/s, env_episode=3888, env_step=1950000, gradient_step=30625, len=250, n/ep=16, n/st=10000, rew=279.87]                           
+
+Epoch #196:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #196: 100%|##########| 10000/10000 [00:10<00:00, 988.99it/s][A
+Epoch #196: 100%|##########| 10000/10000 [00:10<00:00, 988.99it/s, env_episode=3920, env_step=1960000, gradient_step=30782, len=312, n/ep=32, n/st=10000, rew=249.34][AEpoch #196: 10001it [00:10, 989.00it/s, env_episode=3920, env_step=1960000, gradient_step=30782, len=312, n/ep=32, n/st=10000, rew=249.34]                           
+
+Epoch #197:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #197: 100%|##########| 10000/10000 [00:08<00:00, 1146.90it/s][A
+Epoch #197: 100%|##########| 10000/10000 [00:08<00:00, 1146.90it/s, env_episode=3936, env_step=1970000, gradient_step=30939, len=500, n/ep=16, n/st=10000, rew=259.34][AEpoch #197: 10001it [00:08, 1146.98it/s, env_episode=3936, env_step=1970000, gradient_step=30939, len=500, n/ep=16, n/st=10000, rew=259.34]                           
+
+Epoch #198:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #198: 100%|##########| 10000/10000 [00:08<00:00, 1118.42it/s][A
+Epoch #198: 100%|##########| 10000/10000 [00:08<00:00, 1118.42it/s, env_episode=3952, env_step=1980000, gradient_step=31096, len=375, n/ep=16, n/st=10000, rew=189.75][AEpoch #198: 10001it [00:08, 1118.49it/s, env_episode=3952, env_step=1980000, gradient_step=31096, len=375, n/ep=16, n/st=10000, rew=189.75]                           
+
+Epoch #199:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #199: 100%|##########| 10000/10000 [00:09<00:00, 1075.17it/s][A
+Epoch #199: 100%|##########| 10000/10000 [00:09<00:00, 1075.17it/s, env_episode=3968, env_step=1990000, gradient_step=31253, len=250, n/ep=16, n/st=10000, rew=284.54][AEpoch #199: 10001it [00:09, 1075.24it/s, env_episode=3968, env_step=1990000, gradient_step=31253, len=250, n/ep=16, n/st=10000, rew=284.54]                           
+
+Epoch #200:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #200: 100%|##########| 10000/10000 [00:08<00:00, 1203.99it/s][A
+Epoch #200: 100%|##########| 10000/10000 [00:08<00:00, 1203.99it/s, env_episode=4000, env_step=2000000, gradient_step=31410, len=312, n/ep=32, n/st=10000, rew=255.67][AEpoch #200: 10001it [00:08, 1204.07it/s, env_episode=4000, env_step=2000000, gradient_step=31410, len=312, n/ep=32, n/st=10000, rew=255.67]                           
+
+Epoch #201:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #201: 100%|##########| 10000/10000 [00:08<00:00, 1139.12it/s][A
+Epoch #201: 100%|##########| 10000/10000 [00:08<00:00, 1139.12it/s, env_episode=4016, env_step=2010000, gradient_step=31567, len=500, n/ep=16, n/st=10000, rew=276.47][AEpoch #201: 10001it [00:08, 1139.20it/s, env_episode=4016, env_step=2010000, gradient_step=31567, len=500, n/ep=16, n/st=10000, rew=276.47]                           
+
+Epoch #202:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #202: 100%|##########| 10000/10000 [00:08<00:00, 1210.01it/s][A
+Epoch #202: 100%|##########| 10000/10000 [00:08<00:00, 1210.01it/s, env_episode=4032, env_step=2020000, gradient_step=31724, len=375, n/ep=16, n/st=10000, rew=207.87][AEpoch #202: 10001it [00:08, 1210.09it/s, env_episode=4032, env_step=2020000, gradient_step=31724, len=375, n/ep=16, n/st=10000, rew=207.87]                           
+
+Epoch #203:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #203: 100%|##########| 10000/10000 [00:09<00:00, 1079.19it/s][A
+Epoch #203: 100%|##########| 10000/10000 [00:09<00:00, 1079.19it/s, env_episode=4048, env_step=2030000, gradient_step=31881, len=250, n/ep=16, n/st=10000, rew=253.71][AEpoch #203: 10001it [00:09, 1079.19it/s, env_episode=4048, env_step=2030000, gradient_step=31881, len=250, n/ep=16, n/st=10000, rew=253.71]                           
+
+Epoch #204:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #204: 100%|##########| 10000/10000 [00:07<00:00, 1255.11it/s][A
+Epoch #204: 100%|##########| 10000/10000 [00:07<00:00, 1255.11it/s, env_episode=4080, env_step=2040000, gradient_step=32038, len=312, n/ep=32, n/st=10000, rew=254.25][AEpoch #204: 10001it [00:07, 1255.20it/s, env_episode=4080, env_step=2040000, gradient_step=32038, len=312, n/ep=32, n/st=10000, rew=254.25]                           
+
+Epoch #205:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #205: 100%|##########| 10000/10000 [00:08<00:00, 1181.32it/s][A
+Epoch #205: 100%|##########| 10000/10000 [00:08<00:00, 1181.32it/s, env_episode=4096, env_step=2050000, gradient_step=32195, len=500, n/ep=16, n/st=10000, rew=287.98][AEpoch #205: 10001it [00:08, 1181.39it/s, env_episode=4096, env_step=2050000, gradient_step=32195, len=500, n/ep=16, n/st=10000, rew=287.98]                           
+
+Epoch #206:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #206: 100%|##########| 10000/10000 [00:08<00:00, 1180.99it/s][A
+Epoch #206: 100%|##########| 10000/10000 [00:08<00:00, 1180.99it/s, env_episode=4112, env_step=2060000, gradient_step=32352, len=375, n/ep=16, n/st=10000, rew=290.10][AEpoch #206: 10001it [00:08, 1181.07it/s, env_episode=4112, env_step=2060000, gradient_step=32352, len=375, n/ep=16, n/st=10000, rew=290.10]                           
+
+Epoch #207:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #207: 100%|##########| 10000/10000 [00:08<00:00, 1178.02it/s][A
+Epoch #207: 100%|##########| 10000/10000 [00:08<00:00, 1178.02it/s, env_episode=4128, env_step=2070000, gradient_step=32509, len=250, n/ep=16, n/st=10000, rew=306.16][AEpoch #207: 10001it [00:08, 1178.10it/s, env_episode=4128, env_step=2070000, gradient_step=32509, len=250, n/ep=16, n/st=10000, rew=306.16]                           
+
+Epoch #208:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #208: 100%|##########| 10000/10000 [00:08<00:00, 1140.89it/s][A
+Epoch #208: 100%|##########| 10000/10000 [00:08<00:00, 1140.89it/s, env_episode=4160, env_step=2080000, gradient_step=32666, len=312, n/ep=32, n/st=10000, rew=259.05][AEpoch #208: 10001it [00:08, 1140.97it/s, env_episode=4160, env_step=2080000, gradient_step=32666, len=312, n/ep=32, n/st=10000, rew=259.05]                           
+
+Epoch #209:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #209: 100%|##########| 10000/10000 [00:08<00:00, 1163.39it/s][A
+Epoch #209: 100%|##########| 10000/10000 [00:08<00:00, 1163.39it/s, env_episode=4176, env_step=2090000, gradient_step=32823, len=500, n/ep=16, n/st=10000, rew=205.45][AEpoch #209: 10001it [00:08, 1163.46it/s, env_episode=4176, env_step=2090000, gradient_step=32823, len=500, n/ep=16, n/st=10000, rew=205.45]                           
+
+Epoch #210:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #210: 100%|##########| 10000/10000 [00:09<00:00, 1054.26it/s][A
+Epoch #210: 100%|##########| 10000/10000 [00:09<00:00, 1054.26it/s, env_episode=4192, env_step=2100000, gradient_step=32980, len=375, n/ep=16, n/st=10000, rew=272.83][AEpoch #210: 10001it [00:09, 1054.23it/s, env_episode=4192, env_step=2100000, gradient_step=32980, len=375, n/ep=16, n/st=10000, rew=272.83]                           
+
+Epoch #211:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #211: 100%|##########| 10000/10000 [00:09<00:00, 1094.94it/s][A
+Epoch #211: 100%|##########| 10000/10000 [00:09<00:00, 1094.94it/s, env_episode=4208, env_step=2110000, gradient_step=33137, len=250, n/ep=16, n/st=10000, rew=248.27][AEpoch #211: 10001it [00:09, 1095.01it/s, env_episode=4208, env_step=2110000, gradient_step=33137, len=250, n/ep=16, n/st=10000, rew=248.27]                           
+
+Epoch #212:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #212: 100%|##########| 10000/10000 [00:08<00:00, 1163.84it/s][A
+Epoch #212: 100%|##########| 10000/10000 [00:08<00:00, 1163.84it/s, env_episode=4240, env_step=2120000, gradient_step=33294, len=312, n/ep=32, n/st=10000, rew=274.24][AEpoch #212: 10001it [00:08, 1163.91it/s, env_episode=4240, env_step=2120000, gradient_step=33294, len=312, n/ep=32, n/st=10000, rew=274.24]                           
+
+Epoch #213:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #213: 100%|##########| 10000/10000 [00:08<00:00, 1121.98it/s][A
+Epoch #213: 100%|##########| 10000/10000 [00:08<00:00, 1121.98it/s, env_episode=4256, env_step=2130000, gradient_step=33451, len=500, n/ep=16, n/st=10000, rew=305.38][AEpoch #213: 10001it [00:08, 1122.04it/s, env_episode=4256, env_step=2130000, gradient_step=33451, len=500, n/ep=16, n/st=10000, rew=305.38]                           
+
+Epoch #214:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #214: 100%|##########| 10000/10000 [00:08<00:00, 1144.29it/s][A
+Epoch #214: 100%|##########| 10000/10000 [00:08<00:00, 1144.29it/s, env_episode=4272, env_step=2140000, gradient_step=33608, len=375, n/ep=16, n/st=10000, rew=251.16][AEpoch #214: 10001it [00:08, 1144.37it/s, env_episode=4272, env_step=2140000, gradient_step=33608, len=375, n/ep=16, n/st=10000, rew=251.16]                           
+
+Epoch #215:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #215: 100%|##########| 10000/10000 [00:08<00:00, 1147.46it/s][A
+Epoch #215: 100%|##########| 10000/10000 [00:08<00:00, 1147.46it/s, env_episode=4288, env_step=2150000, gradient_step=33765, len=250, n/ep=16, n/st=10000, rew=271.29][AEpoch #215: 10001it [00:08, 1147.54it/s, env_episode=4288, env_step=2150000, gradient_step=33765, len=250, n/ep=16, n/st=10000, rew=271.29]                           
+
+Epoch #216:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #216: 100%|##########| 10000/10000 [00:08<00:00, 1155.85it/s][A
+Epoch #216: 100%|##########| 10000/10000 [00:08<00:00, 1155.85it/s, env_episode=4320, env_step=2160000, gradient_step=33922, len=312, n/ep=32, n/st=10000, rew=258.86][AEpoch #216: 10001it [00:08, 1155.90it/s, env_episode=4320, env_step=2160000, gradient_step=33922, len=312, n/ep=32, n/st=10000, rew=258.86]                           
+
+Epoch #217:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #217: 100%|##########| 10000/10000 [00:09<00:00, 1061.89it/s][A
+Epoch #217: 100%|##########| 10000/10000 [00:09<00:00, 1061.89it/s, env_episode=4336, env_step=2170000, gradient_step=34079, len=500, n/ep=16, n/st=10000, rew=315.07][AEpoch #217: 10001it [00:09, 1061.90it/s, env_episode=4336, env_step=2170000, gradient_step=34079, len=500, n/ep=16, n/st=10000, rew=315.07]                           
+
+Epoch #218:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #218: 100%|##########| 10000/10000 [00:08<00:00, 1113.66it/s][A
+Epoch #218: 100%|##########| 10000/10000 [00:08<00:00, 1113.66it/s, env_episode=4352, env_step=2180000, gradient_step=34236, len=375, n/ep=16, n/st=10000, rew=276.42][AEpoch #218: 10001it [00:08, 1113.73it/s, env_episode=4352, env_step=2180000, gradient_step=34236, len=375, n/ep=16, n/st=10000, rew=276.42]                           
+
+Epoch #219:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #219: 100%|##########| 10000/10000 [00:08<00:00, 1206.50it/s][A
+Epoch #219: 100%|##########| 10000/10000 [00:08<00:00, 1206.50it/s, env_episode=4368, env_step=2190000, gradient_step=34393, len=250, n/ep=16, n/st=10000, rew=294.36][AEpoch #219: 10001it [00:08, 1206.56it/s, env_episode=4368, env_step=2190000, gradient_step=34393, len=250, n/ep=16, n/st=10000, rew=294.36]                           
+
+Epoch #220:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #220: 100%|##########| 10000/10000 [00:08<00:00, 1160.59it/s][A
+Epoch #220: 100%|##########| 10000/10000 [00:08<00:00, 1160.59it/s, env_episode=4400, env_step=2200000, gradient_step=34550, len=312, n/ep=32, n/st=10000, rew=287.20][AEpoch #220: 10001it [00:08, 1160.66it/s, env_episode=4400, env_step=2200000, gradient_step=34550, len=312, n/ep=32, n/st=10000, rew=287.20]                           
+
+Epoch #221:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #221: 100%|##########| 10000/10000 [00:08<00:00, 1112.52it/s][A
+Epoch #221: 100%|##########| 10000/10000 [00:08<00:00, 1112.52it/s, env_episode=4416, env_step=2210000, gradient_step=34707, len=500, n/ep=16, n/st=10000, rew=245.48][AEpoch #221: 10001it [00:08, 1112.59it/s, env_episode=4416, env_step=2210000, gradient_step=34707, len=500, n/ep=16, n/st=10000, rew=245.48]                           
+
+Epoch #222:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #222: 100%|##########| 10000/10000 [00:08<00:00, 1184.78it/s][A
+Epoch #222: 100%|##########| 10000/10000 [00:08<00:00, 1184.78it/s, env_episode=4432, env_step=2220000, gradient_step=34864, len=375, n/ep=16, n/st=10000, rew=302.44][AEpoch #222: 10001it [00:08, 1184.84it/s, env_episode=4432, env_step=2220000, gradient_step=34864, len=375, n/ep=16, n/st=10000, rew=302.44]                           
+
+Epoch #223:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #223: 100%|##########| 10000/10000 [00:08<00:00, 1180.68it/s][A
+Epoch #223: 100%|##########| 10000/10000 [00:08<00:00, 1180.68it/s, env_episode=4448, env_step=2230000, gradient_step=35021, len=250, n/ep=16, n/st=10000, rew=269.46][AEpoch #223: 10001it [00:08, 1180.76it/s, env_episode=4448, env_step=2230000, gradient_step=35021, len=250, n/ep=16, n/st=10000, rew=269.46]                           
+
+Epoch #224:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #224: 100%|##########| 10000/10000 [00:08<00:00, 1126.33it/s][A
+Epoch #224: 100%|##########| 10000/10000 [00:08<00:00, 1126.33it/s, env_episode=4480, env_step=2240000, gradient_step=35178, len=312, n/ep=32, n/st=10000, rew=264.23][AEpoch #224: 10001it [00:08, 1126.31it/s, env_episode=4480, env_step=2240000, gradient_step=35178, len=312, n/ep=32, n/st=10000, rew=264.23]                           
+
+Epoch #225:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #225: 100%|##########| 10000/10000 [00:09<00:00, 1100.13it/s][A
+Epoch #225: 100%|##########| 10000/10000 [00:09<00:00, 1100.13it/s, env_episode=4496, env_step=2250000, gradient_step=35335, len=500, n/ep=16, n/st=10000, rew=274.72][AEpoch #225: 10001it [00:09, 1100.18it/s, env_episode=4496, env_step=2250000, gradient_step=35335, len=500, n/ep=16, n/st=10000, rew=274.72]                           
+
+Epoch #226:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #226: 100%|##########| 10000/10000 [00:09<00:00, 1073.36it/s][A
+Epoch #226: 100%|##########| 10000/10000 [00:09<00:00, 1073.36it/s, env_episode=4512, env_step=2260000, gradient_step=35492, len=375, n/ep=16, n/st=10000, rew=289.51][AEpoch #226: 10001it [00:09, 1073.43it/s, env_episode=4512, env_step=2260000, gradient_step=35492, len=375, n/ep=16, n/st=10000, rew=289.51]                           
+
+Epoch #227:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #227: 100%|##########| 10000/10000 [00:09<00:00, 1100.92it/s][A
+Epoch #227: 100%|##########| 10000/10000 [00:09<00:00, 1100.92it/s, env_episode=4528, env_step=2270000, gradient_step=35649, len=250, n/ep=16, n/st=10000, rew=285.07][AEpoch #227: 10001it [00:09, 1100.99it/s, env_episode=4528, env_step=2270000, gradient_step=35649, len=250, n/ep=16, n/st=10000, rew=285.07]                           
+
+Epoch #228:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #228: 100%|##########| 10000/10000 [00:08<00:00, 1152.69it/s][A
+Epoch #228: 100%|##########| 10000/10000 [00:08<00:00, 1152.69it/s, env_episode=4560, env_step=2280000, gradient_step=35806, len=312, n/ep=32, n/st=10000, rew=283.60][AEpoch #228: 10001it [00:08, 1152.75it/s, env_episode=4560, env_step=2280000, gradient_step=35806, len=312, n/ep=32, n/st=10000, rew=283.60]                           
+
+Epoch #229:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #229: 100%|##########| 10000/10000 [00:08<00:00, 1187.57it/s][A
+Epoch #229: 100%|##########| 10000/10000 [00:08<00:00, 1187.57it/s, env_episode=4576, env_step=2290000, gradient_step=35963, len=500, n/ep=16, n/st=10000, rew=307.43][AEpoch #229: 10001it [00:08, 1187.65it/s, env_episode=4576, env_step=2290000, gradient_step=35963, len=500, n/ep=16, n/st=10000, rew=307.43]                           
+
+Epoch #230:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #230: 100%|##########| 10000/10000 [00:08<00:00, 1171.43it/s][A
+Epoch #230: 100%|##########| 10000/10000 [00:08<00:00, 1171.43it/s, env_episode=4592, env_step=2300000, gradient_step=36120, len=375, n/ep=16, n/st=10000, rew=257.89][AEpoch #230: 10001it [00:08, 1171.51it/s, env_episode=4592, env_step=2300000, gradient_step=36120, len=375, n/ep=16, n/st=10000, rew=257.89]                           
+
+Epoch #231:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #231: 100%|##########| 10000/10000 [00:09<00:00, 1102.48it/s][A
+Epoch #231: 100%|##########| 10000/10000 [00:09<00:00, 1102.48it/s, env_episode=4608, env_step=2310000, gradient_step=36277, len=250, n/ep=16, n/st=10000, rew=278.91][AEpoch #231: 10001it [00:09, 1102.44it/s, env_episode=4608, env_step=2310000, gradient_step=36277, len=250, n/ep=16, n/st=10000, rew=278.91]                           
+
+Epoch #232:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #232: 100%|##########| 10000/10000 [00:08<00:00, 1174.85it/s][A
+Epoch #232: 100%|##########| 10000/10000 [00:08<00:00, 1174.85it/s, env_episode=4640, env_step=2320000, gradient_step=36434, len=312, n/ep=32, n/st=10000, rew=302.42][AEpoch #232: 10001it [00:08, 1174.93it/s, env_episode=4640, env_step=2320000, gradient_step=36434, len=312, n/ep=32, n/st=10000, rew=302.42]                           
+
+Epoch #233:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #233: 100%|##########| 10000/10000 [00:08<00:00, 1121.62it/s][A
+Epoch #233: 100%|##########| 10000/10000 [00:08<00:00, 1121.62it/s, env_episode=4656, env_step=2330000, gradient_step=36591, len=500, n/ep=16, n/st=10000, rew=302.40][AEpoch #233: 10001it [00:08, 1121.69it/s, env_episode=4656, env_step=2330000, gradient_step=36591, len=500, n/ep=16, n/st=10000, rew=302.40]                           
+
+Epoch #234:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #234: 100%|##########| 10000/10000 [00:08<00:00, 1198.37it/s][A
+Epoch #234: 100%|##########| 10000/10000 [00:08<00:00, 1198.37it/s, env_episode=4672, env_step=2340000, gradient_step=36748, len=375, n/ep=16, n/st=10000, rew=244.23][AEpoch #234: 10001it [00:08, 1198.42it/s, env_episode=4672, env_step=2340000, gradient_step=36748, len=375, n/ep=16, n/st=10000, rew=244.23]                           
+
+Epoch #235:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #235: 100%|##########| 10000/10000 [00:08<00:00, 1164.51it/s][A
+Epoch #235: 100%|##########| 10000/10000 [00:08<00:00, 1164.51it/s, env_episode=4688, env_step=2350000, gradient_step=36905, len=250, n/ep=16, n/st=10000, rew=238.28][AEpoch #235: 10001it [00:08, 1164.59it/s, env_episode=4688, env_step=2350000, gradient_step=36905, len=250, n/ep=16, n/st=10000, rew=238.28]                           
+
+Epoch #236:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #236: 100%|##########| 10000/10000 [00:08<00:00, 1145.30it/s][A
+Epoch #236: 100%|##########| 10000/10000 [00:08<00:00, 1145.30it/s, env_episode=4720, env_step=2360000, gradient_step=37062, len=312, n/ep=32, n/st=10000, rew=294.78][AEpoch #236: 10001it [00:08, 1145.38it/s, env_episode=4720, env_step=2360000, gradient_step=37062, len=312, n/ep=32, n/st=10000, rew=294.78]                           
+
+Epoch #237:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #237: 100%|##########| 10000/10000 [00:08<00:00, 1163.22it/s][A
+Epoch #237: 100%|##########| 10000/10000 [00:08<00:00, 1163.22it/s, env_episode=4736, env_step=2370000, gradient_step=37219, len=500, n/ep=16, n/st=10000, rew=272.04][AEpoch #237: 10001it [00:08, 1163.29it/s, env_episode=4736, env_step=2370000, gradient_step=37219, len=500, n/ep=16, n/st=10000, rew=272.04]                           
+
+Epoch #238:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #238: 100%|##########| 10000/10000 [00:08<00:00, 1126.23it/s][A
+Epoch #238: 100%|##########| 10000/10000 [00:08<00:00, 1126.23it/s, env_episode=4752, env_step=2380000, gradient_step=37376, len=375, n/ep=16, n/st=10000, rew=244.49][AEpoch #238: 10001it [00:08, 1126.23it/s, env_episode=4752, env_step=2380000, gradient_step=37376, len=375, n/ep=16, n/st=10000, rew=244.49]                           
+
+Epoch #239:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #239: 100%|##########| 10000/10000 [00:08<00:00, 1208.82it/s][A
+Epoch #239: 100%|##########| 10000/10000 [00:08<00:00, 1208.82it/s, env_episode=4768, env_step=2390000, gradient_step=37533, len=250, n/ep=16, n/st=10000, rew=230.87][AEpoch #239: 10001it [00:08, 1208.90it/s, env_episode=4768, env_step=2390000, gradient_step=37533, len=250, n/ep=16, n/st=10000, rew=230.87]                           
+
+Epoch #240:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #240: 100%|##########| 10000/10000 [00:08<00:00, 1195.83it/s][A
+Epoch #240: 100%|##########| 10000/10000 [00:08<00:00, 1195.83it/s, env_episode=4800, env_step=2400000, gradient_step=37690, len=312, n/ep=32, n/st=10000, rew=276.58][AEpoch #240: 10001it [00:08, 1195.90it/s, env_episode=4800, env_step=2400000, gradient_step=37690, len=312, n/ep=32, n/st=10000, rew=276.58]                           
+
+Epoch #241:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #241: 100%|##########| 10000/10000 [00:08<00:00, 1172.52it/s][A
+Epoch #241: 100%|##########| 10000/10000 [00:08<00:00, 1172.52it/s, env_episode=4816, env_step=2410000, gradient_step=37847, len=500, n/ep=16, n/st=10000, rew=243.97][AEpoch #241: 10001it [00:08, 1172.61it/s, env_episode=4816, env_step=2410000, gradient_step=37847, len=500, n/ep=16, n/st=10000, rew=243.97]                           
+
+Epoch #242:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #242: 100%|##########| 10000/10000 [00:08<00:00, 1163.15it/s][A
+Epoch #242: 100%|##########| 10000/10000 [00:08<00:00, 1163.15it/s, env_episode=4832, env_step=2420000, gradient_step=38004, len=375, n/ep=16, n/st=10000, rew=207.23][AEpoch #242: 10001it [00:08, 1163.22it/s, env_episode=4832, env_step=2420000, gradient_step=38004, len=375, n/ep=16, n/st=10000, rew=207.23]                           
+
+Epoch #243:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #243: 100%|##########| 10000/10000 [00:08<00:00, 1174.58it/s][A
+Epoch #243: 100%|##########| 10000/10000 [00:08<00:00, 1174.58it/s, env_episode=4848, env_step=2430000, gradient_step=38161, len=250, n/ep=16, n/st=10000, rew=255.72][AEpoch #243: 10001it [00:08, 1174.66it/s, env_episode=4848, env_step=2430000, gradient_step=38161, len=250, n/ep=16, n/st=10000, rew=255.72]                           
+
+Epoch #244:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #244: 100%|##########| 10000/10000 [00:08<00:00, 1153.56it/s][A
+Epoch #244: 100%|##########| 10000/10000 [00:08<00:00, 1153.56it/s, env_episode=4880, env_step=2440000, gradient_step=38318, len=312, n/ep=32, n/st=10000, rew=264.73][AEpoch #244: 10001it [00:08, 1153.64it/s, env_episode=4880, env_step=2440000, gradient_step=38318, len=312, n/ep=32, n/st=10000, rew=264.73]                           
+
+Epoch #245:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #245: 100%|##########| 10000/10000 [00:09<00:00, 1103.82it/s][A
+Epoch #245: 100%|##########| 10000/10000 [00:09<00:00, 1103.82it/s, env_episode=4896, env_step=2450000, gradient_step=38475, len=500, n/ep=16, n/st=10000, rew=284.87][AEpoch #245: 10001it [00:09, 1103.81it/s, env_episode=4896, env_step=2450000, gradient_step=38475, len=500, n/ep=16, n/st=10000, rew=284.87]                           
+
+Epoch #246:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #246: 100%|##########| 10000/10000 [00:08<00:00, 1171.40it/s][A
+Epoch #246: 100%|##########| 10000/10000 [00:08<00:00, 1171.40it/s, env_episode=4912, env_step=2460000, gradient_step=38632, len=375, n/ep=16, n/st=10000, rew=256.45][AEpoch #246: 10001it [00:08, 1171.49it/s, env_episode=4912, env_step=2460000, gradient_step=38632, len=375, n/ep=16, n/st=10000, rew=256.45]                           
+
+Epoch #247:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #247: 100%|##########| 10000/10000 [00:08<00:00, 1195.14it/s][A
+Epoch #247: 100%|##########| 10000/10000 [00:08<00:00, 1195.14it/s, env_episode=4928, env_step=2470000, gradient_step=38789, len=250, n/ep=16, n/st=10000, rew=248.55][AEpoch #247: 10001it [00:08, 1195.23it/s, env_episode=4928, env_step=2470000, gradient_step=38789, len=250, n/ep=16, n/st=10000, rew=248.55]                           
+
+Epoch #248:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #248: 100%|##########| 10000/10000 [00:08<00:00, 1200.15it/s][A
+Epoch #248: 100%|##########| 10000/10000 [00:08<00:00, 1200.15it/s, env_episode=4960, env_step=2480000, gradient_step=38946, len=312, n/ep=32, n/st=10000, rew=270.80][AEpoch #248: 10001it [00:08, 1200.23it/s, env_episode=4960, env_step=2480000, gradient_step=38946, len=312, n/ep=32, n/st=10000, rew=270.80]                           
+
+Epoch #249:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #249: 100%|##########| 10000/10000 [00:08<00:00, 1142.16it/s][A
+Epoch #249: 100%|##########| 10000/10000 [00:08<00:00, 1142.16it/s, env_episode=4976, env_step=2490000, gradient_step=39103, len=500, n/ep=16, n/st=10000, rew=272.80][AEpoch #249: 10001it [00:08, 1142.24it/s, env_episode=4976, env_step=2490000, gradient_step=39103, len=500, n/ep=16, n/st=10000, rew=272.80]                           
+
+Epoch #250:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #250: 100%|##########| 10000/10000 [00:08<00:00, 1140.13it/s][A
+Epoch #250: 100%|##########| 10000/10000 [00:08<00:00, 1140.13it/s, env_episode=4992, env_step=2500000, gradient_step=39260, len=375, n/ep=16, n/st=10000, rew=294.00][AEpoch #250: 10001it [00:08, 1140.21it/s, env_episode=4992, env_step=2500000, gradient_step=39260, len=375, n/ep=16, n/st=10000, rew=294.00]                           
+
+Epoch #251:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #251: 100%|##########| 10000/10000 [00:08<00:00, 1185.32it/s][A
+Epoch #251: 100%|##########| 10000/10000 [00:08<00:00, 1185.32it/s, env_episode=5008, env_step=2510000, gradient_step=39417, len=250, n/ep=16, n/st=10000, rew=254.70][AEpoch #251: 10001it [00:08, 1185.40it/s, env_episode=5008, env_step=2510000, gradient_step=39417, len=250, n/ep=16, n/st=10000, rew=254.70]                           
+
+Epoch #252:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #252: 100%|##########| 10000/10000 [00:09<00:00, 1069.28it/s][A
+Epoch #252: 100%|##########| 10000/10000 [00:09<00:00, 1069.28it/s, env_episode=5040, env_step=2520000, gradient_step=39574, len=312, n/ep=32, n/st=10000, rew=285.53][AEpoch #252: 10001it [00:09, 1069.29it/s, env_episode=5040, env_step=2520000, gradient_step=39574, len=312, n/ep=32, n/st=10000, rew=285.53]                           
+
+Epoch #253:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #253: 100%|##########| 10000/10000 [00:08<00:00, 1202.42it/s][A
+Epoch #253: 100%|##########| 10000/10000 [00:08<00:00, 1202.42it/s, env_episode=5056, env_step=2530000, gradient_step=39731, len=500, n/ep=16, n/st=10000, rew=257.04][AEpoch #253: 10001it [00:08, 1202.50it/s, env_episode=5056, env_step=2530000, gradient_step=39731, len=500, n/ep=16, n/st=10000, rew=257.04]                           
+
+Epoch #254:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #254: 100%|##########| 10000/10000 [00:08<00:00, 1171.49it/s][A
+Epoch #254: 100%|##########| 10000/10000 [00:08<00:00, 1171.49it/s, env_episode=5072, env_step=2540000, gradient_step=39888, len=375, n/ep=16, n/st=10000, rew=239.83][AEpoch #254: 10001it [00:08, 1171.57it/s, env_episode=5072, env_step=2540000, gradient_step=39888, len=375, n/ep=16, n/st=10000, rew=239.83]                           
+
+Epoch #255:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #255: 100%|##########| 10000/10000 [00:08<00:00, 1142.98it/s][A
+Epoch #255: 100%|##########| 10000/10000 [00:08<00:00, 1142.98it/s, env_episode=5088, env_step=2550000, gradient_step=40045, len=250, n/ep=16, n/st=10000, rew=242.39][AEpoch #255: 10001it [00:08, 1143.04it/s, env_episode=5088, env_step=2550000, gradient_step=40045, len=250, n/ep=16, n/st=10000, rew=242.39]                           
+
+Epoch #256:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #256: 100%|##########| 10000/10000 [00:08<00:00, 1119.41it/s][A
+Epoch #256: 100%|##########| 10000/10000 [00:08<00:00, 1119.41it/s, env_episode=5120, env_step=2560000, gradient_step=40202, len=312, n/ep=32, n/st=10000, rew=319.75][AEpoch #256: 10001it [00:08, 1119.49it/s, env_episode=5120, env_step=2560000, gradient_step=40202, len=312, n/ep=32, n/st=10000, rew=319.75]                           
+
+Epoch #257:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #257: 100%|##########| 10000/10000 [00:08<00:00, 1156.21it/s][A
+Epoch #257: 100%|##########| 10000/10000 [00:08<00:00, 1156.21it/s, env_episode=5136, env_step=2570000, gradient_step=40359, len=500, n/ep=16, n/st=10000, rew=332.11][AEpoch #257: 10001it [00:08, 1156.29it/s, env_episode=5136, env_step=2570000, gradient_step=40359, len=500, n/ep=16, n/st=10000, rew=332.11]                           
+
+Epoch #258:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #258: 100%|##########| 10000/10000 [00:08<00:00, 1147.35it/s][A
+Epoch #258: 100%|##########| 10000/10000 [00:08<00:00, 1147.35it/s, env_episode=5152, env_step=2580000, gradient_step=40516, len=375, n/ep=16, n/st=10000, rew=251.32][AEpoch #258: 10001it [00:08, 1147.40it/s, env_episode=5152, env_step=2580000, gradient_step=40516, len=375, n/ep=16, n/st=10000, rew=251.32]                           
+
+Epoch #259:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #259: 100%|##########| 10000/10000 [00:09<00:00, 1015.93it/s][A
+Epoch #259: 100%|##########| 10000/10000 [00:09<00:00, 1015.93it/s, env_episode=5168, env_step=2590000, gradient_step=40673, len=250, n/ep=16, n/st=10000, rew=269.80][AEpoch #259: 10001it [00:09, 1015.94it/s, env_episode=5168, env_step=2590000, gradient_step=40673, len=250, n/ep=16, n/st=10000, rew=269.80]                           
+
+Epoch #260:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #260: 100%|##########| 10000/10000 [00:08<00:00, 1154.06it/s][A
+Epoch #260: 100%|##########| 10000/10000 [00:08<00:00, 1154.06it/s, env_episode=5200, env_step=2600000, gradient_step=40830, len=312, n/ep=32, n/st=10000, rew=289.33][AEpoch #260: 10001it [00:08, 1154.14it/s, env_episode=5200, env_step=2600000, gradient_step=40830, len=312, n/ep=32, n/st=10000, rew=289.33]                           
+
+Epoch #261:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #261: 100%|##########| 10000/10000 [00:08<00:00, 1205.20it/s][A
+Epoch #261: 100%|##########| 10000/10000 [00:08<00:00, 1205.20it/s, env_episode=5216, env_step=2610000, gradient_step=40987, len=500, n/ep=16, n/st=10000, rew=308.05][AEpoch #261: 10001it [00:08, 1205.27it/s, env_episode=5216, env_step=2610000, gradient_step=40987, len=500, n/ep=16, n/st=10000, rew=308.05]                           
+
+Epoch #262:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #262: 100%|##########| 10000/10000 [00:09<00:00, 1108.33it/s][A
+Epoch #262: 100%|##########| 10000/10000 [00:09<00:00, 1108.33it/s, env_episode=5232, env_step=2620000, gradient_step=41144, len=375, n/ep=16, n/st=10000, rew=311.51][AEpoch #262: 10001it [00:09, 1108.41it/s, env_episode=5232, env_step=2620000, gradient_step=41144, len=375, n/ep=16, n/st=10000, rew=311.51]                           
+
+Epoch #263:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #263: 100%|##########| 10000/10000 [00:08<00:00, 1223.96it/s][A
+Epoch #263: 100%|##########| 10000/10000 [00:08<00:00, 1223.96it/s, env_episode=5248, env_step=2630000, gradient_step=41301, len=250, n/ep=16, n/st=10000, rew=313.34][AEpoch #263: 10001it [00:08, 1224.04it/s, env_episode=5248, env_step=2630000, gradient_step=41301, len=250, n/ep=16, n/st=10000, rew=313.34]                           
+
+Epoch #264:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #264: 100%|##########| 10000/10000 [00:08<00:00, 1210.38it/s][A
+Epoch #264: 100%|##########| 10000/10000 [00:08<00:00, 1210.38it/s, env_episode=5280, env_step=2640000, gradient_step=41458, len=312, n/ep=32, n/st=10000, rew=254.23][AEpoch #264: 10001it [00:08, 1210.44it/s, env_episode=5280, env_step=2640000, gradient_step=41458, len=312, n/ep=32, n/st=10000, rew=254.23]                           
+
+Epoch #265:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #265: 100%|##########| 10000/10000 [00:08<00:00, 1152.78it/s][A
+Epoch #265: 100%|##########| 10000/10000 [00:08<00:00, 1152.78it/s, env_episode=5296, env_step=2650000, gradient_step=41615, len=500, n/ep=16, n/st=10000, rew=309.14][AEpoch #265: 10001it [00:08, 1152.86it/s, env_episode=5296, env_step=2650000, gradient_step=41615, len=500, n/ep=16, n/st=10000, rew=309.14]                           
+
+Epoch #266:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #266: 100%|##########| 10000/10000 [00:09<00:00, 1103.96it/s][A
+Epoch #266: 100%|##########| 10000/10000 [00:09<00:00, 1103.96it/s, env_episode=5312, env_step=2660000, gradient_step=41772, len=375, n/ep=16, n/st=10000, rew=308.25][AEpoch #266: 10001it [00:09, 1103.97it/s, env_episode=5312, env_step=2660000, gradient_step=41772, len=375, n/ep=16, n/st=10000, rew=308.25]                           
+
+Epoch #267:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #267: 100%|##########| 10000/10000 [00:08<00:00, 1182.86it/s][A
+Epoch #267: 100%|##########| 10000/10000 [00:08<00:00, 1182.86it/s, env_episode=5328, env_step=2670000, gradient_step=41929, len=250, n/ep=16, n/st=10000, rew=268.72][AEpoch #267: 10001it [00:08, 1182.93it/s, env_episode=5328, env_step=2670000, gradient_step=41929, len=250, n/ep=16, n/st=10000, rew=268.72]                           
+
+Epoch #268:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #268: 100%|##########| 10000/10000 [00:08<00:00, 1172.70it/s][A
+Epoch #268: 100%|##########| 10000/10000 [00:08<00:00, 1172.70it/s, env_episode=5360, env_step=2680000, gradient_step=42086, len=312, n/ep=32, n/st=10000, rew=274.57][AEpoch #268: 10001it [00:08, 1172.78it/s, env_episode=5360, env_step=2680000, gradient_step=42086, len=312, n/ep=32, n/st=10000, rew=274.57]                           
+
+Epoch #269:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #269: 100%|##########| 10000/10000 [00:07<00:00, 1260.96it/s][A
+Epoch #269: 100%|##########| 10000/10000 [00:07<00:00, 1260.96it/s, env_episode=5376, env_step=2690000, gradient_step=42243, len=500, n/ep=16, n/st=10000, rew=286.64][AEpoch #269: 10001it [00:07, 1261.05it/s, env_episode=5376, env_step=2690000, gradient_step=42243, len=500, n/ep=16, n/st=10000, rew=286.64]                           
+
+Epoch #270:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #270: 100%|##########| 10000/10000 [00:08<00:00, 1157.67it/s][A
+Epoch #270: 100%|##########| 10000/10000 [00:08<00:00, 1157.67it/s, env_episode=5392, env_step=2700000, gradient_step=42400, len=375, n/ep=16, n/st=10000, rew=311.05][AEpoch #270: 10001it [00:08, 1157.73it/s, env_episode=5392, env_step=2700000, gradient_step=42400, len=375, n/ep=16, n/st=10000, rew=311.05]                           
+
+Epoch #271:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #271: 100%|##########| 10000/10000 [00:07<00:00, 1279.15it/s][A
+Epoch #271: 100%|##########| 10000/10000 [00:07<00:00, 1279.15it/s, env_episode=5408, env_step=2710000, gradient_step=42557, len=250, n/ep=16, n/st=10000, rew=309.91][AEpoch #271: 10001it [00:07, 1279.24it/s, env_episode=5408, env_step=2710000, gradient_step=42557, len=250, n/ep=16, n/st=10000, rew=309.91]                           
+
+Epoch #272:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #272: 100%|##########| 10000/10000 [00:08<00:00, 1229.17it/s][A
+Epoch #272: 100%|##########| 10000/10000 [00:08<00:00, 1229.17it/s, env_episode=5440, env_step=2720000, gradient_step=42714, len=312, n/ep=32, n/st=10000, rew=291.86][AEpoch #272: 10001it [00:08, 1229.25it/s, env_episode=5440, env_step=2720000, gradient_step=42714, len=312, n/ep=32, n/st=10000, rew=291.86]                           
+
+Epoch #273:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #273: 100%|##########| 10000/10000 [00:09<00:00, 1109.15it/s][A
+Epoch #273: 100%|##########| 10000/10000 [00:09<00:00, 1109.15it/s, env_episode=5456, env_step=2730000, gradient_step=42871, len=500, n/ep=16, n/st=10000, rew=300.12][AEpoch #273: 10001it [00:09, 1109.11it/s, env_episode=5456, env_step=2730000, gradient_step=42871, len=500, n/ep=16, n/st=10000, rew=300.12]                           
+
+Epoch #274:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #274: 100%|##########| 10000/10000 [00:08<00:00, 1209.19it/s][A
+Epoch #274: 100%|##########| 10000/10000 [00:08<00:00, 1209.19it/s, env_episode=5472, env_step=2740000, gradient_step=43028, len=375, n/ep=16, n/st=10000, rew=259.87][AEpoch #274: 10001it [00:08, 1209.27it/s, env_episode=5472, env_step=2740000, gradient_step=43028, len=375, n/ep=16, n/st=10000, rew=259.87]                           
+
+Epoch #275:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #275: 100%|##########| 10000/10000 [00:09<00:00, 1069.49it/s][A
+Epoch #275: 100%|##########| 10000/10000 [00:09<00:00, 1069.49it/s, env_episode=5488, env_step=2750000, gradient_step=43185, len=250, n/ep=16, n/st=10000, rew=321.85][AEpoch #275: 10001it [00:09, 1069.56it/s, env_episode=5488, env_step=2750000, gradient_step=43185, len=250, n/ep=16, n/st=10000, rew=321.85]                           
+
+Epoch #276:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #276: 100%|##########| 10000/10000 [00:08<00:00, 1118.14it/s][A
+Epoch #276: 100%|##########| 10000/10000 [00:08<00:00, 1118.14it/s, env_episode=5520, env_step=2760000, gradient_step=43342, len=312, n/ep=32, n/st=10000, rew=304.17][AEpoch #276: 10001it [00:08, 1118.20it/s, env_episode=5520, env_step=2760000, gradient_step=43342, len=312, n/ep=32, n/st=10000, rew=304.17]                           
+
+Epoch #277:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #277: 100%|##########| 10000/10000 [00:09<00:00, 1100.96it/s][A
+Epoch #277: 100%|##########| 10000/10000 [00:09<00:00, 1100.96it/s, env_episode=5536, env_step=2770000, gradient_step=43499, len=500, n/ep=16, n/st=10000, rew=272.26][AEpoch #277: 10001it [00:09, 1101.03it/s, env_episode=5536, env_step=2770000, gradient_step=43499, len=500, n/ep=16, n/st=10000, rew=272.26]                           
+
+Epoch #278:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #278: 100%|##########| 10000/10000 [00:08<00:00, 1236.23it/s][A
+Epoch #278: 100%|##########| 10000/10000 [00:08<00:00, 1236.23it/s, env_episode=5552, env_step=2780000, gradient_step=43656, len=375, n/ep=16, n/st=10000, rew=288.32][AEpoch #278: 10001it [00:08, 1236.30it/s, env_episode=5552, env_step=2780000, gradient_step=43656, len=375, n/ep=16, n/st=10000, rew=288.32]                           
+
+Epoch #279:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #279: 100%|##########| 10000/10000 [00:08<00:00, 1198.30it/s][A
+Epoch #279: 100%|##########| 10000/10000 [00:08<00:00, 1198.30it/s, env_episode=5568, env_step=2790000, gradient_step=43813, len=250, n/ep=16, n/st=10000, rew=256.19][AEpoch #279: 10001it [00:08, 1198.37it/s, env_episode=5568, env_step=2790000, gradient_step=43813, len=250, n/ep=16, n/st=10000, rew=256.19]                           
+
+Epoch #280:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #280: 100%|##########| 10000/10000 [00:08<00:00, 1178.58it/s][A
+Epoch #280: 100%|##########| 10000/10000 [00:08<00:00, 1178.58it/s, env_episode=5600, env_step=2800000, gradient_step=43970, len=312, n/ep=32, n/st=10000, rew=301.53][AEpoch #280: 10001it [00:08, 1178.57it/s, env_episode=5600, env_step=2800000, gradient_step=43970, len=312, n/ep=32, n/st=10000, rew=301.53]                           
+
+Epoch #281:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #281: 100%|##########| 10000/10000 [00:08<00:00, 1181.23it/s][A
+Epoch #281: 100%|##########| 10000/10000 [00:08<00:00, 1181.23it/s, env_episode=5616, env_step=2810000, gradient_step=44127, len=500, n/ep=16, n/st=10000, rew=293.55][AEpoch #281: 10001it [00:08, 1181.31it/s, env_episode=5616, env_step=2810000, gradient_step=44127, len=500, n/ep=16, n/st=10000, rew=293.55]                           
+
+Epoch #282:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #282: 100%|##########| 10000/10000 [00:08<00:00, 1207.41it/s][A
+Epoch #282: 100%|##########| 10000/10000 [00:08<00:00, 1207.41it/s, env_episode=5632, env_step=2820000, gradient_step=44284, len=375, n/ep=16, n/st=10000, rew=301.56][AEpoch #282: 10001it [00:08, 1207.48it/s, env_episode=5632, env_step=2820000, gradient_step=44284, len=375, n/ep=16, n/st=10000, rew=301.56]                           
+
+Epoch #283:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #283: 100%|##########| 10000/10000 [00:08<00:00, 1177.47it/s][A
+Epoch #283: 100%|##########| 10000/10000 [00:08<00:00, 1177.47it/s, env_episode=5648, env_step=2830000, gradient_step=44441, len=250, n/ep=16, n/st=10000, rew=267.23][AEpoch #283: 10001it [00:08, 1177.54it/s, env_episode=5648, env_step=2830000, gradient_step=44441, len=250, n/ep=16, n/st=10000, rew=267.23]                           
+
+Epoch #284:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #284: 100%|##########| 10000/10000 [00:08<00:00, 1130.92it/s][A
+Epoch #284: 100%|##########| 10000/10000 [00:08<00:00, 1130.92it/s, env_episode=5680, env_step=2840000, gradient_step=44598, len=312, n/ep=32, n/st=10000, rew=265.31][AEpoch #284: 10001it [00:08, 1131.00it/s, env_episode=5680, env_step=2840000, gradient_step=44598, len=312, n/ep=32, n/st=10000, rew=265.31]                           
+
+Epoch #285:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #285: 100%|##########| 10000/10000 [00:08<00:00, 1183.28it/s][A
+Epoch #285: 100%|##########| 10000/10000 [00:08<00:00, 1183.28it/s, env_episode=5696, env_step=2850000, gradient_step=44755, len=500, n/ep=16, n/st=10000, rew=305.32][AEpoch #285: 10001it [00:08, 1183.35it/s, env_episode=5696, env_step=2850000, gradient_step=44755, len=500, n/ep=16, n/st=10000, rew=305.32]                           
+
+Epoch #286:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #286: 100%|##########| 10000/10000 [00:09<00:00, 1092.38it/s][A
+Epoch #286: 100%|##########| 10000/10000 [00:09<00:00, 1092.38it/s, env_episode=5712, env_step=2860000, gradient_step=44912, len=375, n/ep=16, n/st=10000, rew=316.67][AEpoch #286: 10001it [00:09, 1092.46it/s, env_episode=5712, env_step=2860000, gradient_step=44912, len=375, n/ep=16, n/st=10000, rew=316.67]                           
+
+Epoch #287:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #287: 100%|##########| 10000/10000 [00:09<00:00, 1078.58it/s][A
+Epoch #287: 100%|##########| 10000/10000 [00:09<00:00, 1078.58it/s, env_episode=5728, env_step=2870000, gradient_step=45069, len=250, n/ep=16, n/st=10000, rew=290.02][AEpoch #287: 10001it [00:09, 1078.57it/s, env_episode=5728, env_step=2870000, gradient_step=45069, len=250, n/ep=16, n/st=10000, rew=290.02]                           
+
+Epoch #288:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #288: 100%|##########| 10000/10000 [00:09<00:00, 1109.20it/s][A
+Epoch #288: 100%|##########| 10000/10000 [00:09<00:00, 1109.20it/s, env_episode=5760, env_step=2880000, gradient_step=45226, len=312, n/ep=32, n/st=10000, rew=324.50][AEpoch #288: 10001it [00:09, 1109.26it/s, env_episode=5760, env_step=2880000, gradient_step=45226, len=312, n/ep=32, n/st=10000, rew=324.50]                           
+
+Epoch #289:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #289: 100%|##########| 10000/10000 [00:08<00:00, 1118.47it/s][A
+Epoch #289: 100%|##########| 10000/10000 [00:08<00:00, 1118.47it/s, env_episode=5776, env_step=2890000, gradient_step=45383, len=500, n/ep=16, n/st=10000, rew=242.23][AEpoch #289: 10001it [00:08, 1118.55it/s, env_episode=5776, env_step=2890000, gradient_step=45383, len=500, n/ep=16, n/st=10000, rew=242.23]                           
+
+Epoch #290:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #290: 100%|##########| 10000/10000 [00:09<00:00, 1089.28it/s][A
+Epoch #290: 100%|##########| 10000/10000 [00:09<00:00, 1089.28it/s, env_episode=5792, env_step=2900000, gradient_step=45540, len=375, n/ep=16, n/st=10000, rew=299.43][AEpoch #290: 10001it [00:09, 1089.35it/s, env_episode=5792, env_step=2900000, gradient_step=45540, len=375, n/ep=16, n/st=10000, rew=299.43]                           
+
+Epoch #291:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #291: 100%|##########| 10000/10000 [00:09<00:00, 1062.19it/s][A
+Epoch #291: 100%|##########| 10000/10000 [00:09<00:00, 1062.19it/s, env_episode=5808, env_step=2910000, gradient_step=45697, len=250, n/ep=16, n/st=10000, rew=342.14][AEpoch #291: 10001it [00:09, 1062.25it/s, env_episode=5808, env_step=2910000, gradient_step=45697, len=250, n/ep=16, n/st=10000, rew=342.14]                           
+
+Epoch #292:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #292: 100%|##########| 10000/10000 [00:08<00:00, 1118.69it/s][A
+Epoch #292: 100%|##########| 10000/10000 [00:08<00:00, 1118.69it/s, env_episode=5840, env_step=2920000, gradient_step=45854, len=312, n/ep=32, n/st=10000, rew=301.81][AEpoch #292: 10001it [00:08, 1118.76it/s, env_episode=5840, env_step=2920000, gradient_step=45854, len=312, n/ep=32, n/st=10000, rew=301.81]                           
+
+Epoch #293:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #293: 100%|##########| 10000/10000 [00:08<00:00, 1115.71it/s][A
+Epoch #293: 100%|##########| 10000/10000 [00:08<00:00, 1115.71it/s, env_episode=5856, env_step=2930000, gradient_step=46011, len=500, n/ep=16, n/st=10000, rew=300.06][AEpoch #293: 10001it [00:08, 1115.79it/s, env_episode=5856, env_step=2930000, gradient_step=46011, len=500, n/ep=16, n/st=10000, rew=300.06]                           
+
+Epoch #294:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #294: 100%|##########| 10000/10000 [00:09<00:00, 1007.38it/s][A
+Epoch #294: 100%|##########| 10000/10000 [00:09<00:00, 1007.38it/s, env_episode=5872, env_step=2940000, gradient_step=46168, len=375, n/ep=16, n/st=10000, rew=245.24][AEpoch #294: 10001it [00:09, 1007.35it/s, env_episode=5872, env_step=2940000, gradient_step=46168, len=375, n/ep=16, n/st=10000, rew=245.24]                           
+
+Epoch #295:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #295: 100%|##########| 10000/10000 [00:08<00:00, 1133.54it/s][A
+Epoch #295: 100%|##########| 10000/10000 [00:08<00:00, 1133.54it/s, env_episode=5888, env_step=2950000, gradient_step=46325, len=250, n/ep=16, n/st=10000, rew=292.83][AEpoch #295: 10001it [00:08, 1133.61it/s, env_episode=5888, env_step=2950000, gradient_step=46325, len=250, n/ep=16, n/st=10000, rew=292.83]                           
+
+Epoch #296:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #296: 100%|##########| 10000/10000 [00:08<00:00, 1154.56it/s][A
+Epoch #296: 100%|##########| 10000/10000 [00:08<00:00, 1154.56it/s, env_episode=5920, env_step=2960000, gradient_step=46482, len=312, n/ep=32, n/st=10000, rew=278.07][AEpoch #296: 10001it [00:08, 1154.64it/s, env_episode=5920, env_step=2960000, gradient_step=46482, len=312, n/ep=32, n/st=10000, rew=278.07]                           
+
+Epoch #297:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #297: 100%|##########| 10000/10000 [00:09<00:00, 1094.55it/s][A
+Epoch #297: 100%|##########| 10000/10000 [00:09<00:00, 1094.55it/s, env_episode=5936, env_step=2970000, gradient_step=46639, len=500, n/ep=16, n/st=10000, rew=298.70][AEpoch #297: 10001it [00:09, 1094.62it/s, env_episode=5936, env_step=2970000, gradient_step=46639, len=500, n/ep=16, n/st=10000, rew=298.70]                           
+
+Epoch #298:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #298: 100%|##########| 10000/10000 [00:08<00:00, 1112.06it/s][A
+Epoch #298: 100%|##########| 10000/10000 [00:08<00:00, 1112.06it/s, env_episode=5952, env_step=2980000, gradient_step=46796, len=375, n/ep=16, n/st=10000, rew=301.63][AEpoch #298: 10001it [00:08, 1112.13it/s, env_episode=5952, env_step=2980000, gradient_step=46796, len=375, n/ep=16, n/st=10000, rew=301.63]                           
+
+Epoch #299:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #299: 100%|##########| 10000/10000 [00:08<00:00, 1168.17it/s][A
+Epoch #299: 100%|##########| 10000/10000 [00:08<00:00, 1168.17it/s, env_episode=5968, env_step=2990000, gradient_step=46953, len=250, n/ep=16, n/st=10000, rew=310.17][AEpoch #299: 10001it [00:08, 1168.25it/s, env_episode=5968, env_step=2990000, gradient_step=46953, len=250, n/ep=16, n/st=10000, rew=310.17]                           
+
+Epoch #300:   0%|          | 0/10000 [00:00<?, ?it/s][A
+Epoch #300: 100%|##########| 10000/10000 [00:09<00:00, 1094.51it/s][A
+Epoch #300: 100%|##########| 10000/10000 [00:09<00:00, 1094.51it/s, env_episode=6000, env_step=3000000, gradient_step=47110, len=312, n/ep=32, n/st=10000, rew=285.52][AEpoch #300: 10001it [00:09, 1094.58it/s, env_episode=6000, env_step=3000000, gradient_step=47110, len=312, n/ep=32, n/st=10000, rew=285.52]                           

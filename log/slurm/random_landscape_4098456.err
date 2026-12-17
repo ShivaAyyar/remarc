@@ -1,0 +1,5 @@
+/var/spool/slurm/job4098456/slurm_script: line 13: .venv/bin/activate: No such file or directory
+Traceback (most recent call last):
+  File "/mnt/vstor/SOM_CCCC_JGS25/sayyar/remarc/examples/new_runtime_comparison_randgen.py", line 7, in <module>
+    import matplotlib.pyplot as plt
+ModuleNotFoundError: No module named 'matplotlib'

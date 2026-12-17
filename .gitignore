@@ -145,7 +145,7 @@ cython_debug/
 *.png
 prof_practice.stats
 *.pdf
-log/*
+#log/*
 !log/runtime/
 !log/runtime/**
 !log/mdp_benchmark/
