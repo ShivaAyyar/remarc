@@ -1,0 +1,2 @@
+task,N,genotypes,L,drugs,seed,states,build_s,solve_s,total_s,baseline_rss_mb,peak_rss_mb,P_mb,P_nnz
+24,3,8,2,4,0,128,0.2529148459434509,0.07976702600717545,0.3326818719506264,644.8984375,648.49609375,0.3811912536621094,33137

@@ -148,6 +148,8 @@ prof_practice.stats
 log/*
 !log/runtime/
 !log/runtime/**
+!log/mdp_benchmark/
+!log/mdp_benchmark/**
 dontsetup.txt
 model_info*.json
 pareto_frontier_results.csv
