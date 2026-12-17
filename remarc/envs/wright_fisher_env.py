@@ -366,6 +366,7 @@ class WrightFisherEnv(gym.Env):
         mutation_rate=1e-4,
         n_frames=1,
         delta_horizon=1,
+        pop_size=10000,
     ):
         total_generations = gen_per_step * episode_steps
         fn_train = functools.partial(
@@ -382,6 +383,7 @@ class WrightFisherEnv(gym.Env):
             mutation_rate,
             n_frames,
             delta_horizon,
+            pop_size,
         )
         fn_test = functools.partial(
             _make_env_test,
@@ -396,6 +398,7 @@ class WrightFisherEnv(gym.Env):
             mutation_rate,
             n_frames,
             delta_horizon,
+            pop_size,
         )
         train_envs = DummyVectorEnv([fn_train for _ in range(n_train)])
         test_envs = DummyVectorEnv([fn_test for _ in range(n_test)])
@@ -457,6 +460,7 @@ class ThreeGenotypeEnv(WrightFisherEnv):
         mutation_rate=1e-4,
         n_frames=1,
         delta_horizon=1,
+        pop_size=10000,
     ):
         total_generations = gen_per_step * episode_steps
         fn_train = functools.partial(
@@ -473,6 +477,7 @@ class ThreeGenotypeEnv(WrightFisherEnv):
             mutation_rate,
             n_frames,
             delta_horizon,
+            pop_size,
         )
         fn_test = functools.partial(
             _make_three_env_test,
@@ -487,6 +492,7 @@ class ThreeGenotypeEnv(WrightFisherEnv):
             mutation_rate,
             n_frames,
             delta_horizon,
+            pop_size,
         )
         # DummyVectorEnv here too — see comment on the import above.
         train_envs = DummyVectorEnv([fn_train for _ in range(n_train)])
@@ -512,6 +518,7 @@ def _make_env_train(
     mutation_rate,
     n_frames,
     delta_horizon,
+    pop_size=10000,
 ):
     return WrightFisherEnv(
         landscape_list=landscape_list,
@@ -526,6 +533,7 @@ def _make_env_train(
         mutation_rate=mutation_rate,
         n_frames=n_frames,
         delta_horizon=delta_horizon,
+        pop_size=pop_size,
     )
 
 
@@ -541,6 +549,7 @@ def _make_env_test(
     mutation_rate,
     n_frames,
     delta_horizon,
+    pop_size=10000,
 ):
     return WrightFisherEnv(
         landscape_list=landscape_list,
@@ -555,6 +564,7 @@ def _make_env_test(
         mutation_rate=mutation_rate,
         n_frames=n_frames,
         delta_horizon=delta_horizon,
+        pop_size=pop_size,
     )
 
 
@@ -571,6 +581,7 @@ def _make_three_env_train(
     mutation_rate,
     n_frames,
     delta_horizon=1,
+    pop_size=10000,
 ):
     return ThreeGenotypeEnv(
         landscape_list=landscape_list,
@@ -585,6 +596,7 @@ def _make_three_env_train(
         mutation_rate=mutation_rate,
         n_frames=n_frames,
         delta_horizon=delta_horizon,
+        pop_size=pop_size,
     )
 
 
@@ -600,6 +612,7 @@ def _make_three_env_test(
     mutation_rate,
     n_frames,
     delta_horizon=1,
+    pop_size=10000,
 ):
     return ThreeGenotypeEnv(
         landscape_list=landscape_list,
@@ -614,4 +627,5 @@ def _make_three_env_test(
         mutation_rate=mutation_rate,
         n_frames=n_frames,
         delta_horizon=delta_horizon,
+        pop_size=pop_size,
     )

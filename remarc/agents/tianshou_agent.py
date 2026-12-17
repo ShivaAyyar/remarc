@@ -479,6 +479,7 @@ def train_wf_landscapes(
         mutation_rate=getattr(p, "mutation_rate", 1e-4),
         n_frames=n_frames,
         delta_horizon=getattr(p, "delta_horizon", 1),
+        pop_size=getattr(p, "pop_size", 10000),
     )
 
     print("Saving testing environments to testing_envs.pkl")
@@ -497,6 +498,7 @@ def train_wf_landscapes(
         mutation_rate=getattr(p, "mutation_rate", 1e-4),
         n_frames=n_frames,
         delta_horizon=getattr(p, "delta_horizon", 1),
+        pop_size=getattr(p, "pop_size", 10000),
     )
 
     test_env_instances = [EnvClass(**env_kwargs) for _ in range(2)]
