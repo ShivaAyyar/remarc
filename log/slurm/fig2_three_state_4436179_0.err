@@ -1198,3 +1198,4 @@
 Epoch #300:   0%|          | 0/10000 [00:00<?, ?it/s][A
 Epoch #300: 100%|##########| 10000/10000 [00:10<00:00, 934.45it/s][A
 Epoch #300: 100%|##########| 10000/10000 [00:10<00:00, 934.45it/s, env_episode=2992, env_step=3000000, gradient_step=47110, len=125, n/ep=16, n/st=10000, rew=171.80][AEpoch #300: 10001it [00:10, 934.51it/s, env_episode=2992, env_step=3000000, gradient_step=47110, len=125, n/ep=16, n/st=10000, rew=171.80]                           
+[2026-12-17T22:34:18.015] error: *** JOB 4436181 ON compt318 CANCELLED AT 2026-12-17T22:34:18 DUE TO TIME LIMIT ***
